@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-05-01 | [金门公园中日本茶园里盛开的樱花，加州旧金山  (© luisascanio/iStock/Getty Images)](https://cn.bing.com/th?id=OHR.GGTeaGarden_ZH-CN8933043250_UHD.jpg) 
+
 2021-04-30 | [处于美轮美奂的光影中的圣米歇尔山 (© Mathieu Rivrin/Getty Images)](https://cn.bing.com/th?id=OHR.MontStMich_ZH-CN8844280566_UHD.jpg) 
 
 2021-04-29 | [鸟瞰Mockhorn岛野生动植物管理区沼泽地内的潮汐通道，弗吉尼亚 (© Shane Gross/Minden Pictures)](https://cn.bing.com/th?id=OHR.Mockhorn_ZH-CN8692203286_UHD.jpg) 
