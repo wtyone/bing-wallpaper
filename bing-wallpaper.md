@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-05-04 | [正爬上唐娜·诺克沙滩的灰海豹，英格兰北林肯郡 (© Frederic Desmette/Minden Pictures)](https://cn.bing.com/th?id=OHR.StarWarsSeal_ZH-CN9173208926_UHD.jpg) 
+
 2021-05-03 | [鸟瞰博登湖上的迈瑙岛，德国 (© Amazing Aerial Agency/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.InselMainauAerial_ZH-CN9105248103_UHD.jpg) 
 
 2021-05-02 | [Rietvlei自然保护区内的雄性布氏斑马，南非 (© Richard Du Toit/Minden Pictures)](https://cn.bing.com/th?id=OHR.LaughingZebras_ZH-CN9034706837_UHD.jpg) 
