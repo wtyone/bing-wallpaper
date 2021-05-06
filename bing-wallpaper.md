@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-05-06 | [托塞加尔瀑布，印度马哈拉施特拉邦 (© Sonali Kumar/iStock/Getty Images Plus)](https://cn.bing.com/th?id=OHR.ThosegharWaterfalls_ZH-CN9371597122_UHD.jpg) 
+
 2021-05-05 | [乔鲁拉大金字塔，墨西哥乔鲁拉 (© mauritius images GmbH/Alamy)](https://cn.bing.com/th?id=OHR.Cholula_ZH-CN9284459784_UHD.jpg) 
 
 2021-05-04 | [正爬上唐娜·诺克沙滩的灰海豹，英格兰北林肯郡 (© Frederic Desmette/Minden Pictures)](https://cn.bing.com/th?id=OHR.StarWarsSeal_ZH-CN9173208926_UHD.jpg) 
