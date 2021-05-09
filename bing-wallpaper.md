@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-05-09 | [海獭妈妈和新生的幼崽，加利福尼亚州蒙特雷湾 (© Suzi Eszterhas/Minden Pictures)](https://cn.bing.com/th?id=OHR.OtterMom_ZH-CN8463720387_UHD.jpg) 
+
 2021-05-08 | [黑尾塍鹬，荷兰 (© Edward van Altena/Minden Pictures)](https://cn.bing.com/th?id=OHR.LimosaLimosa_ZH-CN8008396927_UHD.jpg) 
 
 2021-05-07 | [穆斯黑德湖附近的Norcross Brook河与湿地，缅因州皮斯卡特奎斯 (© Aaron Black-Schmidt/Tandem Stills + Motion)](https://cn.bing.com/th?id=OHR.MaineWetland_ZH-CN7884780461_UHD.jpg) 
