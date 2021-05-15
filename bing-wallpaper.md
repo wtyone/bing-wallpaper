@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-05-15 | [帕瑞纳天文台的望远镜和星迹，智利阿塔卡马沙漠 (© Matteo Omied/Alamy)](https://cn.bing.com/th?id=OHR.ParanalStars_ZH-CN9247250519_UHD.jpg) 
+
 2021-05-14 | [上弗洛雷斯塔附近晨雾中亚马逊雨林，巴西马托格罗索 (© Pulsar Imagens/Alamy)](https://cn.bing.com/th?id=OHR.AltaFloresta_ZH-CN9153671055_UHD.jpg) 
 
 2021-05-13 | [美瑛町的四季彩之丘，日本 (© Tanya Jones/Shutterstock)](https://cn.bing.com/th?id=OHR.ShikisaiBiei_ZH-CN9063139813_UHD.jpg) 
