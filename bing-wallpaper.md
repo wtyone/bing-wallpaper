@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-05-17 | [奥勒松，挪威 (© AWL Images/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.Alesund_ZH-CN9437421934_UHD.jpg) 
+
 2021-05-16 | [鸟瞰瓜塔佩巨岩，哥伦比亚瓜塔佩 (© Amazing Aerial Agency/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.Guatape_ZH-CN9344556154_UHD.jpg) 
 
 2021-05-15 | [帕瑞纳天文台的望远镜和星迹，智利阿塔卡马沙漠 (© Matteo Omied/Alamy)](https://cn.bing.com/th?id=OHR.ParanalStars_ZH-CN9247250519_UHD.jpg) 
