@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-05-18 | [西孟加拉邦的双角犀鸟，印度 (© Debapratim Saha/Minden Pictures)](https://cn.bing.com/th?id=OHR.GreatHornbill_ZH-CN9550236034_UHD.jpg) 
+
 2021-05-17 | [奥勒松，挪威 (© AWL Images/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.Alesund_ZH-CN9437421934_UHD.jpg) 
 
 2021-05-16 | [鸟瞰瓜塔佩巨岩，哥伦比亚瓜塔佩 (© Amazing Aerial Agency/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.Guatape_ZH-CN9344556154_UHD.jpg) 
