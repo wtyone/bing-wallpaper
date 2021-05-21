@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-05-21 | [春季迁徙时正准备起飞的美洲鹤，南达科他州 (© Gerrit Vyn/Minden Pictures)](https://cn.bing.com/th?id=OHR.WhoopingCranes_ZH-CN1637048842_UHD.jpg) 
+
 2021-05-20 | [巴特米尔湖上的落日 ，英格兰湖区 (© Stewart Smith/Alamy)](https://cn.bing.com/th?id=OHR.ButtermereSunset_ZH-CN9706111376_UHD.jpg) 
 
 2021-05-19 | [飘落的杜鹃花瓣铺在Grassy Ridge Bald山的小径上，北卡罗莱纳州皮斯加国家森林 (© aheflin/Getty Images Plus)](https://cn.bing.com/th?id=OHR.RoanRhododendron_ZH-CN6519978283_UHD.jpg) 
