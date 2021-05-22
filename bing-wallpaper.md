@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-05-22 | [由中世纪的城墙包围着的市镇，西班牙滨海托萨 (© dleiva/Alamy)](https://cn.bing.com/th?id=OHR.CapeofTossa_ZH-CN1743321499_UHD.jpg) 
+
 2021-05-21 | [春季迁徙时正准备起飞的美洲鹤，南达科他州 (© Gerrit Vyn/Minden Pictures)](https://cn.bing.com/th?id=OHR.WhoopingCranes_ZH-CN1637048842_UHD.jpg) 
 
 2021-05-20 | [巴特米尔湖上的落日 ，英格兰湖区 (© Stewart Smith/Alamy)](https://cn.bing.com/th?id=OHR.ButtermereSunset_ZH-CN9706111376_UHD.jpg) 
