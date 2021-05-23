@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-05-23 | [纽约公共图书馆总部翻新后的玫瑰主阅览室，纽约市 (© Sascha Kilmer/Getty Images)](https://cn.bing.com/th?id=OHR.RoseRoom_ZH-CN1841119971_UHD.jpg) 
+
 2021-05-22 | [由中世纪的城墙包围着的市镇，西班牙滨海托萨 (© dleiva/Alamy)](https://cn.bing.com/th?id=OHR.CapeofTossa_ZH-CN1743321499_UHD.jpg) 
 
 2021-05-21 | [春季迁徙时正准备起飞的美洲鹤，南达科他州 (© Gerrit Vyn/Minden Pictures)](https://cn.bing.com/th?id=OHR.WhoopingCranes_ZH-CN1637048842_UHD.jpg) 
