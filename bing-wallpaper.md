@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-05-26 | [2015年4月4日摄于Tear Drop Arch附近的月全食，犹他州纪念碑谷 (© Alan Dyer/Alamy)](https://cn.bing.com/th?id=OHR.TearDropEclipse_ZH-CN2282761840_UHD.jpg) 
+
 2021-05-25 | [在多米尼加罗索海岸附近的抹香鲸，加勒比海 (© Tony Wu/Minden Pictures)](https://cn.bing.com/th?id=OHR.TowelDay_ZH-CN2107057381_UHD.jpg) 
 
 2021-05-24 | [由丹麦建筑师Niels Povlsgaard和JohanGjødes设计的无限桥，丹麦奥胡斯 (© Kosmaj/Shutterstock)](https://cn.bing.com/th?id=OHR.AarhusInfinite_ZH-CN1981168082_UHD.jpg) 
