@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-05-27 | [马哈拉施特拉邦的Varandha Ghat，印度 (© AmitRane1975/iStock/Getty Images Plus)](https://cn.bing.com/th?id=OHR.VarandhaGhat_ZH-CN1268827595_UHD.jpg) 
+
 2021-05-26 | [2015年4月4日摄于Tear Drop Arch附近的月全食，犹他州纪念碑谷 (© Alan Dyer/Alamy)](https://cn.bing.com/th?id=OHR.TearDropEclipse_ZH-CN2282761840_UHD.jpg) 
 
 2021-05-25 | [在多米尼加罗索海岸附近的抹香鲸，加勒比海 (© Tony Wu/Minden Pictures)](https://cn.bing.com/th?id=OHR.TowelDay_ZH-CN2107057381_UHD.jpg) 
