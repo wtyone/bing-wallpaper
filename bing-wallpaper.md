@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-06-01 | [鸟瞰罗卡附近的Grotta della Poesia，意大利莱切 (© Amazing Aerial Agency/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.PoetrysCave_ZH-CN3196193909_UHD.jpg) 
+
 2021-05-31 | [新天鹅堡附近Pöllat峡谷的瀑布，德国巴伐利亚 (© Gary Whitton/Alamy)](https://cn.bing.com/th?id=OHR.PoellatWasserfall_ZH-CN3028716235_UHD.jpg) 
 
 2021-05-30 | [海峡群岛附近巨藻林中的加利福尼亚海狮 (© Nature Picture Library/Alamy)](https://cn.bing.com/th?id=OHR.SeaDog_ZH-CN2900177328_UHD.jpg) 
