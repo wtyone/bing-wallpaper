@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-06-02 | [埃托沙国家公园内一处水坑附近的跳羚，纳米比亚 (© Charlie Summers/Minden Pictures)](https://cn.bing.com/th?id=OHR.EstoshaSpringbok_ZH-CN3452100881_UHD.jpg) 
+
 2021-06-01 | [鸟瞰罗卡附近的Grotta della Poesia，意大利莱切 (© Amazing Aerial Agency/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.PoetrysCave_ZH-CN3196193909_UHD.jpg) 
 
 2021-05-31 | [新天鹅堡附近Pöllat峡谷的瀑布，德国巴伐利亚 (© Gary Whitton/Alamy)](https://cn.bing.com/th?id=OHR.PoellatWasserfall_ZH-CN3028716235_UHD.jpg) 
