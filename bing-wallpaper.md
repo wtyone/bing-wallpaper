@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-06-04 | [法国西南部阿卡雄湾的皮拉沙丘 (© aluxum/iStock/Getty Images Plus)](https://cn.bing.com/th?id=OHR.Pilat_ZH-CN0091553547_UHD.jpg) 
+
 2021-06-03 | [斯洛文尼亚索奇河上的木制吊桥上骑自行车的人的鸟瞰图 (© Amazing Aerial Agency/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.SocaCycles_ZH-CN3583247274_UHD.jpg) 
 
 2021-06-02 | [埃托沙国家公园内一处水坑附近的跳羚，纳米比亚 (© Charlie Summers/Minden Pictures)](https://cn.bing.com/th?id=OHR.EstoshaSpringbok_ZH-CN3452100881_UHD.jpg) 
