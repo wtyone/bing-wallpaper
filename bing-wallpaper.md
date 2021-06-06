@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-06-06 | [阿罗芒什莱班的桑树港，法国诺曼底 (© agefotostock/Alamy)](https://cn.bing.com/th?id=OHR.ArromanchesLesBains_ZH-CN0631947158_UHD.jpg) 
+
 2021-06-05 | [La Selva生物站热带雨林树冠上的黑嘴巨嘴鸟，哥斯达黎加 (© Greg Basco/Minden Pictures)](https://cn.bing.com/th?id=OHR.ToucanRainforest_ZH-CN0522556036_UHD.jpg) 
 
 2021-06-04 | [法国西南部阿卡雄湾的皮拉沙丘 (© aluxum/iStock/Getty Images Plus)](https://cn.bing.com/th?id=OHR.Pilat_ZH-CN0091553547_UHD.jpg) 
