@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-06-07 | [向日葵上的靛蓝彩旗鸟 (© William Krumpelman/Getty Images)](https://cn.bing.com/th?id=OHR.BuntingBird_ZH-CN0707942842_UHD.jpg) 
+
 2021-06-06 | [阿罗芒什莱班的桑树港，法国诺曼底 (© agefotostock/Alamy)](https://cn.bing.com/th?id=OHR.ArromanchesLesBains_ZH-CN0631947158_UHD.jpg) 
 
 2021-06-05 | [La Selva生物站热带雨林树冠上的黑嘴巨嘴鸟，哥斯达黎加 (© Greg Basco/Minden Pictures)](https://cn.bing.com/th?id=OHR.ToucanRainforest_ZH-CN0522556036_UHD.jpg) 
