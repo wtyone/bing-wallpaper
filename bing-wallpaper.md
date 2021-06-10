@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-06-10 | [2012年5月20日新墨西哥上空的日环食 (© ssucsy/Getty Images)](https://cn.bing.com/th?id=OHR.AnnularEclipse_ZH-CN2345201060_UHD.jpg) 
+
 2021-06-09 | [埃尔瓦什附近的格拉萨圣母堡，葡萄牙 (© Luis Pina Photography/Shutterstock)](https://cn.bing.com/th?id=OHR.ForteNossa_ZH-CN2163490377_UHD.jpg) 
 
 2021-06-08 | [加利福尼亚湾中数千条杰克鱼成群游动，墨西哥普尔莫角国家公园 (© Christian Vizl/Tandem Stills + Motion)](https://cn.bing.com/th?id=OHR.CortezJacks_ZH-CN1619906832_UHD.jpg) 
