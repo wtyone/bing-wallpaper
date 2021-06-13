@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-06-13 | [北方针叶林中的欧洲棕熊幼崽，芬兰 (© Jules Cox/Minden Pictures)](https://cn.bing.com/th?id=OHR.FinlandBrownBear_ZH-CN5507007611_UHD.jpg) 
+
 2021-06-12 | [大弯国家公园中里奥格兰德河的景色，德克萨斯州 (© Ian Shive/Tandem Stills + Motion)](https://cn.bing.com/th?id=OHR.BBNPGrande_ZH-CN4071551965_UHD.jpg) 
 
 2021-06-11 | [格伦·埃蒂夫盛开着石南花的小湖，苏格兰 (© Oliver Hellowell/Minden Pictures)](https://cn.bing.com/th?id=OHR.GlenEtive_ZH-CN2562811591_UHD.jpg) 
