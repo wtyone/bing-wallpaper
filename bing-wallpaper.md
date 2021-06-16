@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-06-16 | [正在潜水的绿蠵龟，澳大利亚大堡礁 (© imageBROKER/Alamy)](https://cn.bing.com/th?id=OHR.GBRTurtle_ZH-CN6069093254_UHD.jpg) 
+
 2021-06-15 | [鸟瞰皮纳图博火山湖和山脉，菲律宾波拉克 (© Amazing Aerial Agency/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.LakePinatubo_ZH-CN5947011761_UHD.jpg) 
 
 2021-06-14 | [【端午安康】 （ © 	Shutterstock ）](https://cn.bing.com/th?id=OHR.DragonBoatFestival2021_ZH-CN2761776128_UHD.jpg) 
