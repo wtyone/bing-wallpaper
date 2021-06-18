@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-06-18 | [Aerial view of Chapel Bridge over the river Reuss in Lucerne, Switzerland (© Neleman Initiative/Gallery Stock)](https://cn.bing.com/th?id=OHR.ReussRiver_ZH-CN5897721217_UHD.jpg) 
+
 2021-06-17 | [Nā pali海岸上的Bright Eye海蚀洞，夏威夷考艾岛 (© jimkruger/Getty Images)](https://cn.bing.com/th?id=OHR.BrightEye_ZH-CN6196887876_UHD.jpg) 
 
 2021-06-16 | [正在潜水的绿蠵龟，澳大利亚大堡礁 (© imageBROKER/Alamy)](https://cn.bing.com/th?id=OHR.GBRTurtle_ZH-CN6069093254_UHD.jpg) 
