@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-06-22 | [塞里雅兰瀑布后的午夜太阳，冰岛南海岸附近 (© Tom Mackie/plainpicture)](https://cn.bing.com/th?id=OHR.SouthCoast_ZH-CN9438294266_UHD.jpg) 
+
 2021-06-21 | [纳库鲁湖国家公园中的罗氏长颈鹿，肯尼亚 (© Theo Allofs/Minden Pictures)](https://cn.bing.com/th?id=OHR.RothschildGiraffe_ZH-CN9266877986_UHD.jpg) 
 
 2021-06-20 | [育空河附近巢穴中的一对白头海雕和雏鹰，加拿大育空 (© Mark Newman/Minden Pictures)](https://cn.bing.com/th?id=OHR.FatherEagle_ZH-CN6127856255_UHD.jpg) 
