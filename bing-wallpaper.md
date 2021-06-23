@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-06-23 | [日南市的萤火虫，日本鸟取县 (© north-tail/Getty Images Plus)](https://cn.bing.com/th?id=OHR.Nichinan_ZH-CN9549208263_UHD.jpg) 
+
 2021-06-22 | [塞里雅兰瀑布后的午夜太阳，冰岛南海岸附近 (© Tom Mackie/plainpicture)](https://cn.bing.com/th?id=OHR.SouthCoast_ZH-CN9438294266_UHD.jpg) 
 
 2021-06-21 | [纳库鲁湖国家公园中的罗氏长颈鹿，肯尼亚 (© Theo Allofs/Minden Pictures)](https://cn.bing.com/th?id=OHR.RothschildGiraffe_ZH-CN9266877986_UHD.jpg) 
