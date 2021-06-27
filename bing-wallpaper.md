@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-06-27 | [大型火烈鸟迁徙到淡水区，印度 (© Amresh Mishra/500px/Getty Images)](https://cn.bing.com/th?id=OHR.GreaterFlamingosIndia_ZH-CN5655181892_UHD.jpg) 
+
 2021-06-26 | [Kamikōchi, Nagano Prefecture, Japan (© sadao/Shutterstock)](https://cn.bing.com/th?id=OHR.Kamikouchi_ZH-CN5677161294_UHD.jpg) 
 
 2021-06-25 | [皇辉蜂鸟和蜜蜂，哥伦比亚 (© Jiri Hrebicek/Alamy)](https://cn.bing.com/th?id=OHR.Heliodoxa_ZH-CN9872355419_UHD.jpg) 
