@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-06-29 | [拉迪格岛德阿让海滩上的岩石，塞舌尔 (© Roland Gerth/eStock Photo)](https://cn.bing.com/th?id=OHR.RocksSeychelles_ZH-CN0105602892_UHD.jpg) 
+
 2021-06-28 | [戈佐岛上的Cittadella城堡,马耳他 (© Davide Seddio/Getty Images)](https://cn.bing.com/th?id=OHR.Cittadella_ZH-CN0039969121_UHD.jpg) 
 
 2021-06-27 | [大型火烈鸟迁徙到淡水区，印度 (© Amresh Mishra/500px/Getty Images)](https://cn.bing.com/th?id=OHR.GreaterFlamingosIndia_ZH-CN5655181892_UHD.jpg) 
