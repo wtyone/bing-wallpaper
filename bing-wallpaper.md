@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-07-02 | [翘首眺望远方的狐獴，纳米比亚 (© Danita Delimont/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.ShyFive_ZH-CN0542113860_UHD.jpg) 
+
 2021-07-01 | [Ardnamurchan半岛, 苏格兰高地 (© Cavan Images/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.PortuairkBay_ZH-CN5255529820_UHD.jpg) 
 
 2021-06-30 | [薰衣草田，英国牛津 (© Peter Greenway/EyeEm/Getty Images)](https://cn.bing.com/th?id=OHR.LavenderBlooms_ZH-CN5541892943_UHD.jpg) 
