@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-07-04 | [阿尔高阿尔卑斯山脉的Schrecksee湖，德国��伐利亚 (© Andreas Hagspiel/EyeEm/Getty Images)](https://cn.bing.com/th?id=OHR.LakeSchreckseeBY_ZH-CN0786328970_UHD.jpg) 
+
 2021-07-03 | [瓦卡托比国家公园，印度尼西亚 (© Fabio Lamanna/Alamy)](https://cn.bing.com/th?id=OHR.WakatobiNP_ZH-CN0672859436_UHD.jpg) 
 
 2021-07-02 | [翘首眺望远方的狐獴，纳米比亚 (© Danita Delimont/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.ShyFive_ZH-CN0542113860_UHD.jpg) 
