@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-07-06 | [茶色蟆口鸱雏鸟，澳大利亚 (© SnapRapid/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.TawnyFrogmouth_ZH-CN4722501936_UHD.jpg) 
+
 2021-07-05 | [Serra da Malagueta山脉，佛得角圣地亚哥岛 (© Samuel Borges Photography/Shutterstock)](https://cn.bing.com/th?id=OHR.SerraMalagueta_ZH-CN4592152973_UHD.jpg) 
 
 2021-07-04 | [阿尔高阿尔卑斯山脉的Schrecksee湖，德国��伐利亚 (© Andreas Hagspiel/EyeEm/Getty Images)](https://cn.bing.com/th?id=OHR.LakeSchreckseeBY_ZH-CN0786328970_UHD.jpg) 
