@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-07-08 | [阿巴拉契亚国家步道,新泽西州斯托克斯州立森林 (© Frank DeBonis/Getty Images)](https://cn.bing.com/th?id=OHR.AppalachianTrail_ZH-CN5076145300_UHD.jpg) 
+
 2021-07-07 | [乌鲁米耶湖中的岩层，伊朗 (© Ali/Adobe Stock)](https://cn.bing.com/th?id=OHR.LakeUrmia_ZH-CN4941337431_UHD.jpg) 
 
 2021-07-06 | [茶色蟆口鸱雏鸟，澳大利亚 (© SnapRapid/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.TawnyFrogmouth_ZH-CN4722501936_UHD.jpg) 
