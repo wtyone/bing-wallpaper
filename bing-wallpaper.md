@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-07-11 | [螺旋状芦荟 (© David Madison/Getty Images)](https://cn.bing.com/th?id=OHR.SpiralAloe_ZH-CN5594814833_UHD.jpg) 
+
 2021-07-10 | [塔霍河上空的银河，西班牙蒙弗拉圭国家公园 (© Miguel Angel Muñoz Ruiz/Cavan Images)](https://cn.bing.com/th?id=OHR.MonfragueNationalPark_ZH-CN5421553314_UHD.jpg) 
 
 2021-07-09 | [奥提伽，西西里岛锡拉库萨海岸附近的小岛，意大利 (© DaLiu/Shutterstock)](https://cn.bing.com/th?id=OHR.Ortygia_ZH-CN5237934114_UHD.jpg) 
