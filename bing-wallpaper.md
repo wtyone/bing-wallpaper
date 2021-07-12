@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-07-12 | [海浪撞击费尔盖拉什灯塔，葡萄牙波尔图 (© Stephan Zirwes/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.LighthouseWave_ZH-CN5731015881_UHD.jpg) 
+
 2021-07-11 | [螺旋状芦荟 (© David Madison/Getty Images)](https://cn.bing.com/th?id=OHR.SpiralAloe_ZH-CN5594814833_UHD.jpg) 
 
 2021-07-10 | [塔霍河上空的银河，西班牙蒙弗拉圭国家公园 (© Miguel Angel Muñoz Ruiz/Cavan Images)](https://cn.bing.com/th?id=OHR.MonfragueNationalPark_ZH-CN5421553314_UHD.jpg) 
