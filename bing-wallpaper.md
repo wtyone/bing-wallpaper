@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-07-13 | [驼鹿穿过莫兰山下的池塘，怀俄明州大提顿国家公园 (© Jim Stamates/Minden Pictures)](https://cn.bing.com/th?id=OHR.MooseVelvet_ZH-CN5891459899_UHD.jpg) 
+
 2021-07-12 | [海浪撞击费尔盖拉什灯塔，葡萄牙波尔图 (© Stephan Zirwes/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.LighthouseWave_ZH-CN5731015881_UHD.jpg) 
 
 2021-07-11 | [螺旋状芦荟 (© David Madison/Getty Images)](https://cn.bing.com/th?id=OHR.SpiralAloe_ZH-CN5594814833_UHD.jpg) 
