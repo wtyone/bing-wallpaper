@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-07-16 | [蒙舒瓦西海滩，毛里求斯 (© Robert Harding World Imagery/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.MontChoisy_ZH-CN5381112230_UHD.jpg) 
+
 2021-07-15 | [Ngo Dong河两岸的稻田美景，越南宁平省 (© Jeremy Woodhouse/Getty Images)](https://cn.bing.com/th?id=OHR.NgoDong_ZH-CN6211342982_UHD.jpg) 
 
 2021-07-14 | [大溪地海岸附近的乌翅真鲨，法属波利尼西亚 (© Paul Mckenzie/Minden Pictures)](https://cn.bing.com/th?id=OHR.SharkAwareness_ZH-CN6069597614_UHD.jpg) 
