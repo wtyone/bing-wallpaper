@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-07-19 | [麦地那的彩色小巷， 摩洛哥得土安市 (© Jan Wlodarczyk/eStock Photo)](https://cn.bing.com/th?id=OHR.Tetouan_ZH-CN6795834080_UHD.jpg) 
+
 2021-07-18 | [Zinnowitz pier on Usedom island in the Baltic Sea, Germany (© Frank Günther/Getty Images)](https://cn.bing.com/th?id=OHR.ZinnowitzSeebruecke_ZH-CN6706198565_UHD.jpg) 
 
 2021-07-17 | [乌瑟多姆岛上的钦诺维茨码头， 德国波罗的海 (© Robert Thompson/Minden Pictures)](https://cn.bing.com/th?id=OHR.LoepaOberthuri_ZH-CN6569643505_UHD.jpg) 
