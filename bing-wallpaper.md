@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-07-21 | [山脉中的朱砂湖，加拿大落基山脉 (© Glowing Earth Photography/Getty Images)](https://cn.bing.com/th?id=OHR.VermilionLakes_ZH-CN3446257764_UHD.jpg) 
+
 2021-07-20 | [月球的高清合成影像 (© Prathamesh Jaju)](https://cn.bing.com/th?id=OHR.PrathameshJaju_ZH-CN2207606082_UHD.jpg) 
 
 2021-07-19 | [麦地那的彩色小巷， 摩洛哥得土安市 (© Jan Wlodarczyk/eStock Photo)](https://cn.bing.com/th?id=OHR.Tetouan_ZH-CN6795834080_UHD.jpg) 
