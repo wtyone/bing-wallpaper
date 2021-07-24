@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-07-24 | [四只爪哇树蛙趴在树茎上，印度尼西亚 (© SnapRapid/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.JavanCousins_ZH-CN2694602511_UHD.jpg) 
+
 2021-07-23 | [东京塔，日本东京都港区 (© Yukinori Hasumi/Getty Images)](https://cn.bing.com/th?id=OHR.TokyoMetropolis_ZH-CN2580870845_UHD.jpg) 
 
 2021-07-22 | [伊豆半岛海岸附近的 Minokake-Iwa 奇岩群，日本 (© Krzysztof Baranowski/Getty Images)](https://cn.bing.com/th?id=OHR.MinokakeRocks_ZH-CN2474262090_UHD.jpg) 
