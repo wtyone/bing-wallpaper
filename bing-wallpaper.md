@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-07-26 | [Walakiri海滩的红树林，印度尼西亚松巴岛 (© Tengguo Wu/Getty Images)](https://cn.bing.com/th?id=OHR.DancingTrees_ZH-CN2946844631_UHD.jpg) 
+
 2021-07-25 | [皮丘拉湖畔的乌代布尔城市宫殿，印度 (© Chaiyun Damkaew/Getty Images)](https://cn.bing.com/th?id=OHR.CityPalaceUdaipur_ZH-CN2773121437_UHD.jpg) 
 
 2021-07-24 | [四只爪哇树蛙趴在树茎上，印度尼西亚 (© SnapRapid/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.JavanCousins_ZH-CN2694602511_UHD.jpg) 
