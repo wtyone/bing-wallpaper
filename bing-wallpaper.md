@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-08-01 | [东洛锡安的金黄麦田，苏格兰 (© Scott Masterton/plainpicture)](https://cn.bing.com/th?id=OHR.LammasDay_ZH-CN4229387191_UHD.jpg) 
+
 2021-07-31 | [姆科马齐国家公园的北部胭脂红食蜂鸟和欧洲食蜂鸟，坦桑尼亚 (© webguzs/Getty Images)](https://cn.bing.com/th?id=OHR.TanzaniaBeeEater_ZH-CN3246625733_UHD.jpg) 
 
 2021-07-30 | [阿卡迪亚国家公园里的水獭悬崖，缅因州 (© dbimages/Alamy)](https://cn.bing.com/th?id=OHR.OtterCliff_ZH-CN3062794263_UHD.jpg) 
