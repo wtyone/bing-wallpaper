@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-08-03 | [蒙特城堡，意大利普利亚大区 (© Toni Spagone/Alamy)](https://cn.bing.com/th?id=OHR.CasteldelMonte_ZH-CN4436589634_UHD.jpg) 
+
 2021-08-02 | [圆顶礁国家公园的大教堂谷，犹他州 (© Tim Fitzharris/Minden Pictures)](https://cn.bing.com/th?id=OHR.UpperCathedral_ZH-CN4349673438_UHD.jpg) 
 
 2021-08-01 | [东洛锡安的金黄麦田，苏格兰 (© Scott Masterton/plainpicture)](https://cn.bing.com/th?id=OHR.LammasDay_ZH-CN4229387191_UHD.jpg) 
