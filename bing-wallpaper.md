@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-08-07 | [乌尤尼盐沼上的锥形盐堆，玻利维亚 (© John Shaw/Minden Pictures)](https://cn.bing.com/th?id=OHR.SaltCones_ZH-CN4825397608_UHD.jpg) 
+
 2021-08-06 | [从索尔兹伯里的峭壁上俯瞰爱丁堡，苏格兰荷里路德公园 (© Andrew Merry/Getty Images)](https://cn.bing.com/th?id=OHR.SalisburyCrags_ZH-CN4712204475_UHD.jpg) 
 
 2021-08-05 | [波白克岛的小尖塔岩石，英格兰多塞特 (© James Osmond/Alamy)](https://cn.bing.com/th?id=OHR.DorsetPinnacles_ZH-CN2764578102_UHD.jpg) 
