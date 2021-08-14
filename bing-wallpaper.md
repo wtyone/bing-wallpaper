@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-08-14 | [死亡谷国家公园里的优比喜比火山口，加利福尼亚州 (© Albert Knapp/Alamy)](https://cn.bing.com/th?id=OHR.UbehebeCrater_ZH-CN0157876978_UHD.jpg) 
+
 2021-08-13 | [安斯海滩上的角眼沙蟹，塞舌尔普拉兰岛 (© Ingo Schulz/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.Southpaw_ZH-CN0080320297_UHD.jpg) 
 
 2021-08-12 | [奥卡万戈三角洲上的非洲草原象群，博茨瓦纳 (© Juan-Carlos Munoz/Minden Pictures)](https://cn.bing.com/th?id=OHR.OkavangoHerd_ZH-CN1931628892_UHD.jpg) 
