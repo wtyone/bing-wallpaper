@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-08-16 | [落日时分的香巴拉过山车剪影，西班牙塔拉戈纳萨洛 (© Joaquim F. P./Getty Images)](https://cn.bing.com/th?id=OHR.PortAventura_ZH-CN0298709661_UHD.jpg) 
+
 2021-08-15 | [苏黎世湖岸边的室外游泳池，瑞士 (© Amazing Aerial Agency/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.StrandbadTiefenbrunnen_ZH-CN0240023450_UHD.jpg) 
 
 2021-08-14 | [死亡谷国家公园里的优比喜比火山口，加利福尼亚州 (© Albert Knapp/Alamy)](https://cn.bing.com/th?id=OHR.UbehebeCrater_ZH-CN0157876978_UHD.jpg) 
