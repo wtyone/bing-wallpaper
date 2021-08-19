@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-08-19 | [巨型海洋蝠鲼和摄影师，澳大利亚宁格罗海岸 (© Shutterstock Premier)](https://cn.bing.com/th?id=OHR.GiantManta_ZH-CN0594951444_UHD.jpg) 
+
 2021-08-18 | [杜布罗夫尼克老城，克罗地亚 (© Jeremy Woodhouse/Getty Images)](https://cn.bing.com/th?id=OHR.RedRoofTile_ZH-CN0528575898_UHD.jpg) 
 
 2021-08-17 | [天堂之路，新泽西州瓦瓦安达州立公园 (© Leembe/Getty Images)](https://cn.bing.com/th?id=OHR.PochuckValley_ZH-CN0432836291_UHD.jpg) 
