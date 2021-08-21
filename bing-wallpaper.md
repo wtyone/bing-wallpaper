@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-08-21 | [港边的小米努灯塔，法国布雷斯特 (© Mathieu Rivrin/Getty Images)](https://cn.bing.com/th?id=OHR.PetitMinou_ZH-CN0758401900_UHD.jpg) 
+
 2021-08-20 | [位于阿曼和迪拜酋长国边界的鲁卜哈利沙漠 (© Daniel Schoenen/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.EmptyQuarter_ZH-CN0670918289_UHD.jpg) 
 
 2021-08-19 | [巨型海洋蝠鲼和摄影师，澳大利亚宁格罗海岸 (© Shutterstock Premier)](https://cn.bing.com/th?id=OHR.GiantManta_ZH-CN0594951444_UHD.jpg) 
