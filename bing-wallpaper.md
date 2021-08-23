@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-08-23 | [浅水滩上的小蓝鹭，古巴 (© Sergey Uryadnikov/Alamy)](https://cn.bing.com/th?id=OHR.LittleBlueHeron_ZH-CN0892428603_UHD.jpg) 
+
 2021-08-22 | [奥林匹克海岸国家海洋保护区的海岸线，美国华盛顿州 (© Chris Moore/Tandem Stills + Motion)](https://cn.bing.com/th?id=OHR.OlympicCoast_ZH-CN0827844876_UHD.jpg) 
 
 2021-08-21 | [港边的小米努灯塔，法国布雷斯特 (© Mathieu Rivrin/Getty Images)](https://cn.bing.com/th?id=OHR.PetitMinou_ZH-CN0758401900_UHD.jpg) 
