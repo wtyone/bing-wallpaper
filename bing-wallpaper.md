@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-08-25 | [美国大峡谷北缘的天使之窗，亚利桑那州 (© Tim Fitzharris/Minden Pictures)](https://cn.bing.com/th?id=OHR.WalhallaOverlook_ZH-CN1059655401_UHD.jpg) 
+
 2021-08-24 | [排成篱笆模样的旧滑板，夏威夷毛伊岛 (© Matt Anderson Photography/Getty Images)](https://cn.bing.com/th?id=OHR.HippieTown_ZH-CN0980866245_UHD.jpg) 
 
 2021-08-23 | [浅水滩上的小蓝鹭，古巴 (© Sergey Uryadnikov/Alamy)](https://cn.bing.com/th?id=OHR.LittleBlueHeron_ZH-CN0892428603_UHD.jpg) 
