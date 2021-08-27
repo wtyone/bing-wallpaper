@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-08-27 | [镶嵌在巨石之间的石屋，葡萄牙 (© Olimpio Fantuz/eStock Photo)](https://cn.bing.com/th?id=OHR.FlintstoneHouse_ZH-CN0784178650_UHD.jpg) 
+
 2021-08-26 | [一只海蛞蝓正在进食银币水母，澳大利亚新南威尔士州 (© Gary Bell/Minden Pictures)](https://cn.bing.com/th?id=OHR.SeaSwallow_ZH-CN1134903878_UHD.jpg) 
 
 2021-08-25 | [美国大峡谷北缘的天使之窗，亚利桑那州 (© Tim Fitzharris/Minden Pictures)](https://cn.bing.com/th?id=OHR.WalhallaOverlook_ZH-CN1059655401_UHD.jpg) 
