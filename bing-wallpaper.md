@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-08-29 | [Ruskeala山地公园的地下湖， 俄罗斯卡累利阿 (© Konstantin Trubavin/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.Ruskeala_ZH-CN0059931600_UHD.jpg) 
+
 2021-08-28 | [红嘴牛椋鸟和高角羚， 南非姆普马兰加省 (© Heini Wehrle/Minden Pictures)](https://cn.bing.com/th?id=OHR.Mpumalanga_ZH-CN9666962271_UHD.jpg) 
 
 2021-08-27 | [镶嵌在巨石之间的石屋，葡萄牙 (© Olimpio Fantuz/eStock Photo)](https://cn.bing.com/th?id=OHR.FlintstoneHouse_ZH-CN0784178650_UHD.jpg) 
