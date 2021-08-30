@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-08-30 | [菲律宾马荣山的火山口冒烟 (© Per-Andre Hoffmann/Cavan)](https://cn.bing.com/th?id=OHR.MayonVolcano_ZH-CN0183039911_UHD.jpg) 
+
 2021-08-29 | [Ruskeala山地公园的地下湖， 俄罗斯卡累利阿 (© Konstantin Trubavin/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.Ruskeala_ZH-CN0059931600_UHD.jpg) 
 
 2021-08-28 | [红嘴牛椋鸟和高角羚， 南非姆普马兰加省 (© Heini Wehrle/Minden Pictures)](https://cn.bing.com/th?id=OHR.Mpumalanga_ZH-CN9666962271_UHD.jpg) 
