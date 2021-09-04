@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-09-04 | [静立枝头的朱红蜂鸟 (© Dee/Getty Images)](https://cn.bing.com/th?id=OHR.AnnasHummingbird_ZH-CN0832228710_UHD.jpg) 
+
 2021-09-03 | [比斯蒂荒野上的“外星孵化场”，新墨西哥州 (© Ian Shive/Tandem Stills + Motion)](https://cn.bing.com/th?id=OHR.AlienEggs_ZH-CN0732640719_UHD.jpg) 
 
 2021-09-02 | [弗拉维亚港，意大利撒丁岛 (© Visualframing/Adobe Stock)](https://cn.bing.com/th?id=OHR.PortoFlavia_ZH-CN0573894597_UHD.jpg) 
