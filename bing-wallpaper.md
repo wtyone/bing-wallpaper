@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-09-06 | [约克郡谷地国家公园里的山丘，英格兰 (© davidnmoorhouse/iStock/Getty Images Plus)](https://cn.bing.com/th?id=OHR.HowgillFells_ZH-CN1134328886_UHD.jpg) 
+
 2021-09-05 | [在大运河上举办的赛船节， 意大利威尼斯 (© Alexander Duffner/Alamy)](https://cn.bing.com/th?id=OHR.GCVenice_ZH-CN0993336331_UHD.jpg) 
 
 2021-09-04 | [静立枝头的朱红蜂鸟 (© Dee/Getty Images)](https://cn.bing.com/th?id=OHR.AnnasHummingbird_ZH-CN0832228710_UHD.jpg) 
