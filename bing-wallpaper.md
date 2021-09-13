@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-09-13 | [威尼斯海滩滑板公园鸟瞰图，洛杉矶 (© Ingus Kruklitis/Getty Images)](https://cn.bing.com/th?id=OHR.VeniceBeach_ZH-CN9971532384_UHD.jpg) 
+
 2021-09-12 | [印度西孟加拉邦的亚洲象 (© Avijan Saha/Minden Pictures)](https://cn.bing.com/th?id=OHR.AsianElephants_ZH-CN2736490825_UHD.jpg) 
 
 2021-09-11 | [Treetop walkway in Hainich National Park, Thuringia, Germany (© mauritius images GmbH/Alamy)](https://cn.bing.com/th?id=OHR.HainichBaumwipfelpfad_ZH-CN2635981561_UHD.jpg) 
