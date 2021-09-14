@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-09-14 | [冰岛北部内陆景观中的Aldeyjarfoss瀑布 (© Jim Patterson/Tandem Stills + Motion)](https://cn.bing.com/th?id=OHR.Aldeyjarfoss_ZH-CN0106567013_UHD.jpg) 
+
 2021-09-13 | [威尼斯海滩滑板公园鸟瞰图，洛杉矶 (© Ingus Kruklitis/Getty Images)](https://cn.bing.com/th?id=OHR.VeniceBeach_ZH-CN9971532384_UHD.jpg) 
 
 2021-09-12 | [印度西孟加拉邦的亚洲象 (© Avijan Saha/Minden Pictures)](https://cn.bing.com/th?id=OHR.AsianElephants_ZH-CN2736490825_UHD.jpg) 
