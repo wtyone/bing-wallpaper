@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-09-18 | [四川成都熊猫基地的小熊猫 (© Biosphoto/Alamy)](https://cn.bing.com/th?id=OHR.Firefox_ZH-CN0575885603_UHD.jpg) 
+
 2021-09-17 | [贝纳吉尔洞穴，葡萄牙阿尔加维 (© Michael Malorny/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.BenagilCave_ZH-CN0480408879_UHD.jpg) 
 
 2021-09-16 | [阿拉普扎的船屋，印度喀拉拉邦 (© Martin Harvey/The Image Bank/Getty Images)](https://cn.bing.com/th?id=OHR.HouseboatKerala_ZH-CN0318796630_UHD.jpg) 
