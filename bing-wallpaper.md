@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-09-22 | [白犀牛宝宝和它的妈妈 (© Martin Harvey/Alamy)](https://cn.bing.com/th?id=OHR.BabyRhino_ZH-CN1456333192_UHD.jpg) 
+
 2021-09-21 | [【中秋快乐】 （ © shutterstock ）](https://cn.bing.com/th?id=OHR.MidAutumnFestival2021_ZH-CN7657484762_UHD.jpg) 
 
 2021-09-20 | [秋季在湿地上空迁徙的椋鸟群 (© Viking/Alamy)](https://cn.bing.com/th?id=OHR.BlackSun_ZH-CN0889682619_UHD.jpg) 
