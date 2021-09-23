@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-09-23 | [蔚蓝色的海王星 (© NASA/JPL)](https://cn.bing.com/th?id=OHR.BrilliantBlue_ZH-CN1727875801_UHD.jpg) 
+
 2021-09-22 | [白犀牛宝宝和它的妈妈 (© Martin Harvey/Alamy)](https://cn.bing.com/th?id=OHR.BabyRhino_ZH-CN1456333192_UHD.jpg) 
 
 2021-09-21 | [【中秋快乐】 （ © shutterstock ）](https://cn.bing.com/th?id=OHR.MidAutumnFestival2021_ZH-CN7657484762_UHD.jpg) 
