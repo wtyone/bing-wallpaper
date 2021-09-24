@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-09-24 | [阿玛斯广场上的库斯科大教堂，库斯科，秘鲁 (© sharptoyou/Shutterstock)](https://cn.bing.com/th?id=OHR.CuscoCathedral_ZH-CN9834821723_UHD.jpg) 
+
 2021-09-23 | [蔚蓝色的海王星 (© NASA/JPL)](https://cn.bing.com/th?id=OHR.BrilliantBlue_ZH-CN1727875801_UHD.jpg) 
 
 2021-09-22 | [白犀牛宝宝和它的妈妈 (© Martin Harvey/Alamy)](https://cn.bing.com/th?id=OHR.BabyRhino_ZH-CN1456333192_UHD.jpg) 
