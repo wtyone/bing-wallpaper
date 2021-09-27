@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-09-27 | [Pico Bonito国家公园里的刺蛾，洪都拉斯 (© Mac Stone/Tandem Stills + Motion)](https://cn.bing.com/th?id=OHR.PicoThorn_ZH-CN0359446116_UHD.jpg) 
+
 2021-09-26 | [注入海中的马更些河，加拿大 (© Norman Kuring, GSFC/NASA/USGS Landsat)](https://cn.bing.com/th?id=OHR.MackenzieRiver_ZH-CN0214805768_UHD.jpg) 
 
 2021-09-25 | [豪猪山荒野国家公园中的小路，美国密歇根州 (© Pat & Chuck Blackley/Alamy)](https://cn.bing.com/th?id=OHR.PorkiesTrail_ZH-CN0014697428_UHD.jpg) 
