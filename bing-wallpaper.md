@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-09-30 | [加利福尼亚州的一艘集装箱船，美国 (© Cameron Venti/Getty Images)](https://cn.bing.com/th?id=OHR.ContainerShip_ZH-CN0850122021_UHD.jpg) 
+
 2021-09-29 | [加拿大西北部的一头美洲野牛 (© Don Johnston/agefotostock)](https://cn.bing.com/th?id=OHR.WoodBison_ZH-CN0663388789_UHD.jpg) 
 
 2021-09-28 | [布罗兹湿地国家公园，英国诺福克郡 (© Steven Docwra/Getty Images)](https://cn.bing.com/th?id=OHR.TheBroads_ZH-CN0485661191_UHD.jpg) 
