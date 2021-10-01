@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-10-01 | [潘塔纳尔湿地的风信子金刚鹦鹉，巴西 (© David Pattyn/Minden Pictures)](https://cn.bing.com/th?id=OHR.HyacinthMacaws_ZH-CN1191345036_UHD.jpg) 
+
 2021-09-30 | [加利福尼亚州的一艘集装箱船，美国 (© Cameron Venti/Getty Images)](https://cn.bing.com/th?id=OHR.ContainerShip_ZH-CN0850122021_UHD.jpg) 
 
 2021-09-29 | [加拿大西北部的一头美洲野牛 (© Don Johnston/agefotostock)](https://cn.bing.com/th?id=OHR.WoodBison_ZH-CN0663388789_UHD.jpg) 
