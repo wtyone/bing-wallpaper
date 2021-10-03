@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-10-03 | [古罗马斗兽场，西班牙桑蒂蓬塞镇的罗马古城遗迹 (© Amazing Aerial Agency/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.Italica_ZH-CN1692906751_UHD.jpg) 
+
 2021-10-02 | [北坡自治市镇的伊维沙克河，阿拉斯加州 (© Don Paulson/Danita Delimont)](https://cn.bing.com/th?id=OHR.IvishakRiver_ZH-CN1464216156_UHD.jpg) 
 
 2021-10-01 | [潘塔纳尔湿地的风信子金刚鹦鹉，巴西 (© David Pattyn/Minden Pictures)](https://cn.bing.com/th?id=OHR.HyacinthMacaws_ZH-CN1191345036_UHD.jpg) 
