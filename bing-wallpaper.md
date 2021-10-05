@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-10-05 | [爱德华王子岛的森林和树冠，加拿大 (© OliverChilds/Getty Images)](https://cn.bing.com/th?id=OHR.FallPEI_ZH-CN2044233645_UHD.jpg) 
+
 2021-10-04 | [绚烂的仙女座星系 (© NASA/JPL-Caltech)](https://cn.bing.com/th?id=OHR.Andromeda_ZH-CN1967953496_UHD.jpg) 
 
 2021-10-03 | [古罗马斗兽场，西班牙桑蒂蓬塞镇的罗马古城遗迹 (© Amazing Aerial Agency/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.Italica_ZH-CN1692906751_UHD.jpg) 
