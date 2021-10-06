@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-10-06 | [达拉斯分水岭, 科罗拉多州西南部 (© Ronda Kimbrow/Shutterstock)](https://cn.bing.com/th?id=OHR.SWColorado_ZH-CN2381176407_UHD.jpg) 
+
 2021-10-05 | [爱德华王子岛的森林和树冠，加拿大 (© OliverChilds/Getty Images)](https://cn.bing.com/th?id=OHR.FallPEI_ZH-CN2044233645_UHD.jpg) 
 
 2021-10-04 | [绚烂的仙女座星系 (© NASA/JPL-Caltech)](https://cn.bing.com/th?id=OHR.Andromeda_ZH-CN1967953496_UHD.jpg) 
