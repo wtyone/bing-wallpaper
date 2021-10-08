@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-10-08 | [海草中的章鱼，法国利翁湾 (© BIOSPHOTO/Alamy)](https://cn.bing.com/th?id=OHR.FriendlyOctopus_ZH-CN2519447724_UHD.jpg) 
+
 2021-10-07 | [Khuean Srinagarindra国家公园的Huay Mae Khamin瀑布,泰国 (© Casper1774Studio/Getty Images)](https://cn.bing.com/th?id=OHR.HuayMaeKhamin_ZH-CN2718383027_UHD.jpg) 
 
 2021-10-06 | [达拉斯分水岭, 科罗拉多州西南部 (© Ronda Kimbrow/Shutterstock)](https://cn.bing.com/th?id=OHR.SWColorado_ZH-CN2381176407_UHD.jpg) 
