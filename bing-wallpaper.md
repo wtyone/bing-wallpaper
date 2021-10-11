@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-10-11 | [拉莫里斯国家公园中的Wapizagonke湖区，加拿大魁北克 (© Instants/Getty Images)](https://cn.bing.com/th?id=OHR.MauricieAutumn_ZH-CN3300167870_UHD.jpg) 
+
 2021-10-10 | [五彩缤纷的鲍鱼贝壳，新西兰 (© Lynda Harper/Minden Pictures)](https://cn.bing.com/th?id=OHR.AbaloneShell_ZH-CN3205304974_UHD.jpg) 
 
 2021-10-09 | [野生动物保护区中的沙丘鹤和野鸭，美国新墨西哥州 (© Cathy & Gordon Illg/Jaynes Gallery/DanitaDelimont.com)](https://cn.bing.com/th?id=OHR.SandhillApache_ZH-CN3021579142_UHD.jpg) 
