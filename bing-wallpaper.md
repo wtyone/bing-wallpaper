@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-10-13 | [侏罗纪时期的鱼龙化石，英国多塞特 (© Christopher Jones/Alamy)](https://cn.bing.com/th?id=OHR.IchthyosaurFossil_ZH-CN3662909435_UHD.jpg) 
+
 2021-10-12 | [布列塔尼大区的城市圣马洛，法国 (© Mathieu Rivrin/Moment/Getty Images)](https://cn.bing.com/th?id=OHR.StMalo_ZH-CN3452597997_UHD.jpg) 
 
 2021-10-11 | [拉莫里斯国家公园中的Wapizagonke湖区，加拿大魁北克 (© Instants/Getty Images)](https://cn.bing.com/th?id=OHR.MauricieAutumn_ZH-CN3300167870_UHD.jpg) 
