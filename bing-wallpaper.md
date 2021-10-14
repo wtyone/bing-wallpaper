@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-10-14 | [星空下的仙人掌家族，美国萨瓜罗国家公园 (© Christian Foto Az/Shutterstock)](https://cn.bing.com/th?id=OHR.SaguaroFamily_ZH-CN3845395676_UHD.jpg) 
+
 2021-10-13 | [侏罗纪时期的鱼龙化石，英国多塞特 (© Christopher Jones/Alamy)](https://cn.bing.com/th?id=OHR.IchthyosaurFossil_ZH-CN3662909435_UHD.jpg) 
 
 2021-10-12 | [布列塔尼大区的城市圣马洛，法国 (© Mathieu Rivrin/Moment/Getty Images)](https://cn.bing.com/th?id=OHR.StMalo_ZH-CN3452597997_UHD.jpg) 
