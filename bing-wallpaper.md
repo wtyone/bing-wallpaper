@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-10-15 | [世界著名气泡酒产地普罗塞克山丘,意大利威尼托 (© Olimpio Fantuz/Sime/eStock Photo)](https://cn.bing.com/th?id=OHR.ProseccoHills_ZH-CN3931715664_UHD.jpg) 
+
 2021-10-14 | [星空下的仙人掌家族，美国萨瓜罗国家公园 (© Christian Foto Az/Shutterstock)](https://cn.bing.com/th?id=OHR.SaguaroFamily_ZH-CN3845395676_UHD.jpg) 
 
 2021-10-13 | [侏罗纪时期的鱼龙化石，英国多塞特 (© Christopher Jones/Alamy)](https://cn.bing.com/th?id=OHR.IchthyosaurFossil_ZH-CN3662909435_UHD.jpg) 
