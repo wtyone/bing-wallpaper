@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-10-17 | [华卡雷瓦雷瓦森林的红木纪念树林，新西兰北岛 (© Michael Breitung/Huber/eStock Photo)](https://cn.bing.com/th?id=OHR.Whakarewarewa_ZH-CN4957778498_UHD.jpg) 
+
 2021-10-16 | [哈特谢普苏特女王神庙鸟瞰图，埃及卢克索古城 (© Ratnakorn Piyasirisorost/Moment/Getty Images)](https://cn.bing.com/th?id=OHR.Hatshepsut_ZH-CN4516192627_UHD.jpg) 
 
 2021-10-15 | [世界著名气泡酒产地普罗塞克山丘,意大利威尼托 (© Olimpio Fantuz/Sime/eStock Photo)](https://cn.bing.com/th?id=OHR.ProseccoHills_ZH-CN3931715664_UHD.jpg) 
