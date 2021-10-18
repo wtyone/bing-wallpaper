@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-10-18 | [史诺多尼亚国家公园的Capel Curig，英国威尔士 (© Sebastian Wasek/Sime/eStock Photo)](https://cn.bing.com/th?id=OHR.CapelCurig_ZH-CN5115677414_UHD.jpg) 
+
 2021-10-17 | [华卡雷瓦雷瓦森林的红木纪念树林，新西兰北岛 (© Michael Breitung/Huber/eStock Photo)](https://cn.bing.com/th?id=OHR.Whakarewarewa_ZH-CN4957778498_UHD.jpg) 
 
 2021-10-16 | [哈特谢普苏特女王神庙鸟瞰图，埃及卢克索古城 (© Ratnakorn Piyasirisorost/Moment/Getty Images)](https://cn.bing.com/th?id=OHR.Hatshepsut_ZH-CN4516192627_UHD.jpg) 
