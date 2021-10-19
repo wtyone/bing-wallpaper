@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-10-19 | [马德拉岛的法纳尔森林，葡萄牙 (© Val Thoermer/Alamy)](https://cn.bing.com/th?id=OHR.FanalMadeira_ZH-CN5337723033_UHD.jpg) 
+
 2021-10-18 | [史诺多尼亚国家公园的Capel Curig，英国威尔士 (© Sebastian Wasek/Sime/eStock Photo)](https://cn.bing.com/th?id=OHR.CapelCurig_ZH-CN5115677414_UHD.jpg) 
 
 2021-10-17 | [华卡雷瓦雷瓦森林的红木纪念树林，新西兰北岛 (© Michael Breitung/Huber/eStock Photo)](https://cn.bing.com/th?id=OHR.Whakarewarewa_ZH-CN4957778498_UHD.jpg) 
