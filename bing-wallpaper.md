@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-10-20 | [微笑的树懒,哥斯达黎加 (© Lukas Kovarik/Shutterstock)](https://cn.bing.com/th?id=OHR.SmileySloth_ZH-CN5943980097_UHD.jpg) 
+
 2021-10-19 | [马德拉岛的法纳尔森林，葡萄牙 (© Val Thoermer/Alamy)](https://cn.bing.com/th?id=OHR.FanalMadeira_ZH-CN5337723033_UHD.jpg) 
 
 2021-10-18 | [史诺多尼亚国家公园的Capel Curig，英国威尔士 (© Sebastian Wasek/Sime/eStock Photo)](https://cn.bing.com/th?id=OHR.CapelCurig_ZH-CN5115677414_UHD.jpg) 
