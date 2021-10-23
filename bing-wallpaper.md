@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-10-23 | [波西米亚瑞士国家公园里的红角鸮，捷克共和国 (© Milan Zygmunt/Alamy)](https://cn.bing.com/th?id=OHR.ScopsOwl_ZH-CN1547209464_UHD.jpg) 
+
 2021-10-22 | [划过湖面上空的新智彗星，加拿大贾斯珀国家公园 (© Stocktrek Images, Inc./Alamy)](https://cn.bing.com/th?id=OHR.Neowise_ZH-CN1308687945_UHD.jpg) 
 
 2021-10-21 | [阿查法拉亚盆地的秃柏和西班牙苔藓，路易斯安那州 (© Chris Moore/Exploring Light Photography/Tandem Stills + Motion)](https://cn.bing.com/th?id=OHR.AtchafalayaMoss_ZH-CN6079994094_UHD.jpg) 
