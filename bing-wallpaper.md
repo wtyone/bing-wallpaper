@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-10-25 | [阿尔达河上的魔鬼桥，保加利亚 (© Petar Mladenov/Alamy)](https://cn.bing.com/th?id=OHR.BulgariaDevilBridge_ZH-CN1894068778_UHD.jpg) 
+
 2021-10-24 | [像巨大指纹一样的Bavljenac岛，克罗地亚 (© Julien Duval/Amazing Aerial Agency)](https://cn.bing.com/th?id=OHR.Bavljenac_ZH-CN1739905750_UHD.jpg) 
 
 2021-10-23 | [波西米亚瑞士国家公园里的红角鸮，捷克共和国 (© Milan Zygmunt/Alamy)](https://cn.bing.com/th?id=OHR.ScopsOwl_ZH-CN1547209464_UHD.jpg) 
