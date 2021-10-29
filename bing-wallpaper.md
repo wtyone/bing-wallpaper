@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-10-29 | [冷漠的渡鸦们，美国阿拉斯加州 (© Brian Browitt Photo/Adobe Stock)](https://cn.bing.com/th?id=OHR.UnkindnessRavens_ZH-CN2840574948_UHD.jpg) 
+
 2021-10-28 | [北奥塞梯-阿兰共和国的一片墓地，俄罗斯 (© Yakov Oskanov/Shutterstock)](https://cn.bing.com/th?id=OHR.Dargavs_ZH-CN2721319869_UHD.jpg) 
 
 2021-10-27 | [牛顿市的一片南瓜地，美国马萨诸塞州 (© Frank Debonis/EyeEm/Alamy)](https://cn.bing.com/th?id=OHR.NewtonPumpkins_ZH-CN2560195971_UHD.jpg) 
