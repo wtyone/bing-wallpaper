@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-10-30 | [薄雾笼罩的松树林，越南 (© Thanh Thuy/Moment/Getty Images)](https://cn.bing.com/th?id=OHR.MistyForest_ZH-CN3024731044_UHD.jpg) 
+
 2021-10-29 | [冷漠的渡鸦们，美国阿拉斯加州 (© Brian Browitt Photo/Adobe Stock)](https://cn.bing.com/th?id=OHR.UnkindnessRavens_ZH-CN2840574948_UHD.jpg) 
 
 2021-10-28 | [北奥塞梯-阿兰共和国的一片墓地，俄罗斯 (© Yakov Oskanov/Shutterstock)](https://cn.bing.com/th?id=OHR.Dargavs_ZH-CN2721319869_UHD.jpg) 
