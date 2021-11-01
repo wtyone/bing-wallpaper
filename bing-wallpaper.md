@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-11-01 | [海滩上的三趾鹬，法国布列塔尼大区 (© Fabrice Cahez/Minden Pictures)](https://cn.bing.com/th?id=OHR.LittleBirds_ZH-CN3637653515_UHD.jpg) 
+
 2021-10-31 | [约克大教堂墙上的怪诞雕塑，英格兰北约克郡 (© John Potter/Alamy)](https://cn.bing.com/th?id=OHR.YorkMinster_ZH-CN3129176050_UHD.jpg) 
 
 2021-10-30 | [薄雾笼罩的松树林，越南 (© Thanh Thuy/Moment/Getty Images)](https://cn.bing.com/th?id=OHR.MistyForest_ZH-CN3024731044_UHD.jpg) 
