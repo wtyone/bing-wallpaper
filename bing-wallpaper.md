@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-11-03 | [海月水母和一群无刺的黄金水母，印度尼西亚 (© Alex Mustard/Minden Pictures)](https://cn.bing.com/th?id=OHR.MoonJellyDay_ZH-CN4121466496_UHD.jpg) 
+
 2021-11-02 | [亡灵节上点缀公墓的万寿菊，墨西哥米却肯州 (© Irwin Barrett/Design Pics/Alamy)](https://cn.bing.com/th?id=OHR.CinnamonFernNS_ZH-CN3822051382_UHD.jpg) 
 
 2021-11-01 | [海滩上的三趾鹬，法国布列塔尼大区 (© Fabrice Cahez/Minden Pictures)](https://cn.bing.com/th?id=OHR.LittleBirds_ZH-CN3637653515_UHD.jpg) 
