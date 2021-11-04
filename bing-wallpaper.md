@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-11-04 | [托利莫尔森林公园的弗利桥，英国北爱尔兰 (© Adrian McGlynn/Alamy)](https://cn.bing.com/th?id=OHR.FoleysBridge_ZH-CN4338959688_UHD.jpg) 
+
 2021-11-03 | [海月水母和一群无刺的黄金水母，印度尼西亚 (© Alex Mustard/Minden Pictures)](https://cn.bing.com/th?id=OHR.MoonJellyDay_ZH-CN4121466496_UHD.jpg) 
 
 2021-11-02 | [亡灵节上点缀公墓的万寿菊，墨西哥米却肯州 (© Irwin Barrett/Design Pics/Alamy)](https://cn.bing.com/th?id=OHR.CinnamonFernNS_ZH-CN3822051382_UHD.jpg) 
