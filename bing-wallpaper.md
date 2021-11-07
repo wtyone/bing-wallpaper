@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-11-07 | [日出时的麦克拱岩，俄勒冈南海岸 (© Dennis Frates/Alamy)](https://cn.bing.com/th?id=OHR.MackArch_ZH-CN1068755647_UHD.jpg) 
+
 2021-11-06 | [布鲁克顿的一只雌性袋食蚁兽，西澳大利亚州 (© Martin Willis/Minden Pictures)](https://cn.bing.com/th?id=OHR.WANumbat_ZH-CN0953446849_UHD.jpg) 
 
 2021-11-05 | [帕尔默河上的红桥，加拿大魁北克省 (© Jean Surprenant/Getty Images)](https://cn.bing.com/th?id=OHR.PontRouge_ZH-CN0788212424_UHD.jpg) 
