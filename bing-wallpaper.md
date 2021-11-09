@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-11-09 | [悬崖上雕刻的古老岩石墓葬，土耳其达利安附近 (© Reinhard Schmid/eStock Photo)](https://cn.bing.com/th?id=OHR.DalyanTombs_ZH-CN1519154607_UHD.jpg) 
+
 2021-11-08 | [好奇地看着相机的北极熊，加拿大丘吉尔镇 (© Matthias Breiter/Minden Pictures)](https://cn.bing.com/th?id=OHR.ChurchillBears_ZH-CN1430090934_UHD.jpg) 
 
 2021-11-07 | [日出时的麦克拱岩，俄勒冈南海岸 (© Dennis Frates/Alamy)](https://cn.bing.com/th?id=OHR.MackArch_ZH-CN1068755647_UHD.jpg) 
