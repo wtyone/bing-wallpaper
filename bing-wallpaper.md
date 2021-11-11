@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-11-11 | [梅加拉亚邦的七姐妹瀑布，印度 (© Upamanyoo Das/Shutterstock)](https://cn.bing.com/th?id=OHR.NohsngithiangFalls_ZH-CN1819466830_UHD.jpg) 
+
 2021-11-10 | [坎伯兰岛国家海岸，美国佐治亚州 (© Wilsilver77/Getty Images Plus)](https://cn.bing.com/th?id=OHR.CumberlandSeashore_ZH-CN1662936356_UHD.jpg) 
 
 2021-11-09 | [悬崖上雕刻的古老岩石墓葬，土耳其达利安附近 (© Reinhard Schmid/eStock Photo)](https://cn.bing.com/th?id=OHR.DalyanTombs_ZH-CN1519154607_UHD.jpg) 
