@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-11-13 | [鸟瞰埃尔塔霍峡谷, 西班牙龙达小镇 (© Jude Newkirk/Amazing Aerial Agency)](https://cn.bing.com/th?id=OHR.ElTajo_ZH-CN2134749418_UHD.jpg) 
+
 2021-11-12 | [海狸湾度假公园, 美国俄克拉何马州 (© Inge Johnsson/Alamy)](https://cn.bing.com/th?id=OHR.BeaversBend_ZH-CN1916035610_UHD.jpg) 
 
 2021-11-11 | [梅加拉亚邦的七姐妹瀑布，印度 (© Upamanyoo Das/Shutterstock)](https://cn.bing.com/th?id=OHR.NohsngithiangFalls_ZH-CN1819466830_UHD.jpg) 
