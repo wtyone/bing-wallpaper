@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-11-15 | [憨态可掬的海牛, 美国佛罗里达州 (© Paul E Tessier/Cavan Images/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.FloridaManatee_ZH-CN2405291075_UHD.jpg) 
+
 2021-11-14 | [第一悬崖步道，瑞士格林德瓦 (© Hans-Georg Eiben/eStock Photo)](https://cn.bing.com/th?id=OHR.FirstCliff_ZH-CN2308482395_UHD.jpg) 
 
 2021-11-13 | [鸟瞰埃尔塔霍峡谷, 西班牙龙达小镇 (© Jude Newkirk/Amazing Aerial Agency)](https://cn.bing.com/th?id=OHR.ElTajo_ZH-CN2134749418_UHD.jpg) 
