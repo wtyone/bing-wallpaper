@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-11-18 | [潘塔纳尔湿地的风信子金刚鹦鹉，巴西 (© David Pattyn/Minden Pictures)](https://cn.bing.com/th?id=OHR.HyacinthMacaws_ZH-CN1191345036_UHD.jpg) 
+
 2021-11-17 | [螺旋沼泽鸟兽禁猎区的小径,佛罗里达州 (© Bill Gozansky/Alamy)](https://cn.bing.com/th?id=OHR.CorkscrewSwamp_ZH-CN2637396790_UHD.jpg) 
 
 2021-11-16 | [穿越格伦菲南高架桥的蒸汽火车，苏格兰因弗内斯郡 (© The Escape of Malee/Shutterstock)](https://cn.bing.com/th?id=OHR.HogwartsExpress_ZH-CN2774508923_UHD.jpg) 
