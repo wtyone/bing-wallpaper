@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-11-19 | [The Subway slot canyon in Zion National Park, Utah (© Stan Moniz/Tandem Stills + Motion)](https://cn.bing.com/th?id=OHR.LeftForkNorth_ZH-CN8798894034_UHD.jpg) 
+
 2021-11-18 | [潘塔纳尔湿地的风信子金刚鹦鹉，巴西 (© David Pattyn/Minden Pictures)](https://cn.bing.com/th?id=OHR.HyacinthMacaws_ZH-CN1191345036_UHD.jpg) 
 
 2021-11-17 | [螺旋沼泽鸟兽禁猎区的小径,佛罗里达州 (© Bill Gozansky/Alamy)](https://cn.bing.com/th?id=OHR.CorkscrewSwamp_ZH-CN2637396790_UHD.jpg) 
