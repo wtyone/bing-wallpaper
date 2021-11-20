@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-11-20 | [阿西尼博因山公园的秋叶，加拿大不列颠哥伦比亚省 (© Mitch Pittman/TANDEM Stills + Motion)](https://cn.bing.com/th?id=OHR.FallAssiniboine_ZH-CN8878734090_UHD.jpg) 
+
 2021-11-19 | [The Subway slot canyon in Zion National Park, Utah (© Stan Moniz/Tandem Stills + Motion)](https://cn.bing.com/th?id=OHR.LeftForkNorth_ZH-CN8798894034_UHD.jpg) 
 
 2021-11-18 | [潘塔纳尔湿地的风信子金刚鹦鹉，巴西 (© David Pattyn/Minden Pictures)](https://cn.bing.com/th?id=OHR.HyacinthMacaws_ZH-CN1191345036_UHD.jpg) 
