@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-11-22 | [伊吕波坂山道，日本日光市 (© LightRecords/Shutterstock)](https://cn.bing.com/th?id=OHR.IrohazakaRoad_ZH-CN9151363864_UHD.jpg) 
+
 2021-11-21 | [Invergarry村庄附近的森林，苏格兰 (© Matt Anderson Photography/Getty Images)](https://cn.bing.com/th?id=OHR.Invergarry_ZH-CN9013535988_UHD.jpg) 
 
 2021-11-20 | [阿西尼博因山公园的秋叶，加拿大不列颠哥伦比亚省 (© Mitch Pittman/TANDEM Stills + Motion)](https://cn.bing.com/th?id=OHR.FallAssiniboine_ZH-CN8878734090_UHD.jpg) 
