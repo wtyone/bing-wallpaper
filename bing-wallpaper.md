@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-11-23 | [菊石亚纲壳体的横截面 (© Marianna Armata/Getty Images)](https://cn.bing.com/th?id=OHR.AmmoniteShell_ZH-CN9232274077_UHD.jpg) 
+
 2021-11-22 | [伊吕波坂山道，日本日光市 (© LightRecords/Shutterstock)](https://cn.bing.com/th?id=OHR.IrohazakaRoad_ZH-CN9151363864_UHD.jpg) 
 
 2021-11-21 | [Invergarry村庄附近的森林，苏格兰 (© Matt Anderson Photography/Getty Images)](https://cn.bing.com/th?id=OHR.Invergarry_ZH-CN9013535988_UHD.jpg) 
