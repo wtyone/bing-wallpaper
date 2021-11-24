@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-11-24 | [独特的巧克力山，菲律宾薄荷岛 (© Danita Delimont/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.ChocoHillBohol_ZH-CN9297094265_UHD.jpg) 
+
 2021-11-23 | [菊石亚纲壳体的横截面 (© Marianna Armata/Getty Images)](https://cn.bing.com/th?id=OHR.AmmoniteShell_ZH-CN9232274077_UHD.jpg) 
 
 2021-11-22 | [伊吕波坂山道，日本日光市 (© LightRecords/Shutterstock)](https://cn.bing.com/th?id=OHR.IrohazakaRoad_ZH-CN9151363864_UHD.jpg) 
