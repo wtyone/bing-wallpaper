@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-11-25 | [凯恩戈姆山国家公园的欧亚红松鼠，苏格兰高地 (© Scotland: The Big Picture/Minden Pictures)](https://cn.bing.com/th?id=OHR.SquirrelsCairngorms_ZH-CN9369511507_UHD.jpg) 
+
 2021-11-24 | [独特的巧克力山，菲律宾薄荷岛 (© Danita Delimont/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.ChocoHillBohol_ZH-CN9297094265_UHD.jpg) 
 
 2021-11-23 | [菊石亚纲壳体的横截面 (© Marianna Armata/Getty Images)](https://cn.bing.com/th?id=OHR.AmmoniteShell_ZH-CN9232274077_UHD.jpg) 
