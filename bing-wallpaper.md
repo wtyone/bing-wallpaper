@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-11-27 | [伊兰谷中的Pen y Garreg水坝，威尔士 (© Joe Daniel Price/Moment Open/Getty Images)](https://cn.bing.com/th?id=OHR.ElanValley_ZH-CN9533069637_UHD.jpg) 
+
 2021-11-26 | [枝头上的太平鸟（北美亚种），加拿大 (© Mircea Costina/Alamy)](https://cn.bing.com/th?id=OHR.WinterWaxwing_ZH-CN9435499385_UHD.jpg) 
 
 2021-11-25 | [凯恩戈姆山国家公园的欧亚红松鼠，苏格兰高地 (© Scotland: The Big Picture/Minden Pictures)](https://cn.bing.com/th?id=OHR.SquirrelsCairngorms_ZH-CN9369511507_UHD.jpg) 
