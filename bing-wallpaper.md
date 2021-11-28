@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-11-28 | [古老的水青冈树，英国北安普顿郡 (© Andrew Baskott/Alamy)](https://cn.bing.com/th?id=OHR.BeechTrees_ZH-CN9605292244_UHD.jpg) 
+
 2021-11-27 | [伊兰谷中的Pen y Garreg水坝，威尔士 (© Joe Daniel Price/Moment Open/Getty Images)](https://cn.bing.com/th?id=OHR.ElanValley_ZH-CN9533069637_UHD.jpg) 
 
 2021-11-26 | [枝头上的太平鸟（北美亚种），加拿大 (© Mircea Costina/Alamy)](https://cn.bing.com/th?id=OHR.WinterWaxwing_ZH-CN9435499385_UHD.jpg) 
