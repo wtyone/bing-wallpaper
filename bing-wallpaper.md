@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-11-29 | [被白雪覆盖的彩虹山，秘鲁 (© Jude Newkirk/Amazing Aerial Agency)](https://cn.bing.com/th?id=OHR.RainbowMountain_ZH-CN9670076890_UHD.jpg) 
+
 2021-11-28 | [古老的水青冈树，英国北安普顿郡 (© Andrew Baskott/Alamy)](https://cn.bing.com/th?id=OHR.BeechTrees_ZH-CN9605292244_UHD.jpg) 
 
 2021-11-27 | [伊兰谷中的Pen y Garreg水坝，威尔士 (© Joe Daniel Price/Moment Open/Getty Images)](https://cn.bing.com/th?id=OHR.ElanValley_ZH-CN9533069637_UHD.jpg) 
