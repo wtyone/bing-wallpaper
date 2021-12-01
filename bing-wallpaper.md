@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-12-01 | [库佛维尔岛附近的蓝色冰山，南极洲 (© Mike Hill/Getty Images)](https://cn.bing.com/th?id=OHR.CuvervilleIsland_ZH-CN9814166047_UHD.jpg) 
+
 2021-11-30 | [马赛马拉国家保护区中的非洲草原象，肯尼亚 (© Yva Momatiuk and John Eastcott/Minden Pictures)](https://cn.bing.com/th?id=OHR.ElephantGiving_ZH-CN9743352473_UHD.jpg) 
 
 2021-11-29 | [被白雪覆盖的彩虹山，秘鲁 (© Jude Newkirk/Amazing Aerial Agency)](https://cn.bing.com/th?id=OHR.RainbowMountain_ZH-CN9670076890_UHD.jpg) 
