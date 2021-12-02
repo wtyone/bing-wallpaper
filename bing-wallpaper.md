@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-12-02 | [迪纳利国家公园里的白大角羊，阿拉斯加 (© Patrick J. Endres/Getty Images)](https://cn.bing.com/th?id=OHR.DenaliDall_ZH-CN9952652691_UHD.jpg) 
+
 2021-12-01 | [库佛维尔岛附近的蓝色冰山，南极洲 (© Mike Hill/Getty Images)](https://cn.bing.com/th?id=OHR.CuvervilleIsland_ZH-CN9814166047_UHD.jpg) 
 
 2021-11-30 | [马赛马拉国家保护区中的非洲草原象，肯尼亚 (© Yva Momatiuk and John Eastcott/Minden Pictures)](https://cn.bing.com/th?id=OHR.ElephantGiving_ZH-CN9743352473_UHD.jpg) 
