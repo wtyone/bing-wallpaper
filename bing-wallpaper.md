@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-12-04 | [马赛马拉国家保护区中的猎豹母子，肯尼亚 (© gudkovandrey/Adobe Stock)](https://cn.bing.com/th?id=OHR.MotherCheetah_ZH-CN6992630248_UHD.jpg) 
+
 2021-12-03 | [披着一层霜花的秋叶 (© sagarmanis/Getty Images)](https://cn.bing.com/th?id=OHR.FrostLeaves_ZH-CN6851974281_UHD.jpg) 
 
 2021-12-02 | [迪纳利国家公园里的白大角羊，阿拉斯加 (© Patrick J. Endres/Getty Images)](https://cn.bing.com/th?id=OHR.DenaliDall_ZH-CN9952652691_UHD.jpg) 
