@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-12-05 | [夜幕下的萨尔察赫河，奥地利萨尔茨堡 (© MacEaton/Alamy)](https://cn.bing.com/th?id=OHR.SalzburgKrampus_ZH-CN7355658592_UHD.jpg) 
+
 2021-12-04 | [马赛马拉国家保护区中的猎豹母子，肯尼亚 (© gudkovandrey/Adobe Stock)](https://cn.bing.com/th?id=OHR.MotherCheetah_ZH-CN6992630248_UHD.jpg) 
 
 2021-12-03 | [披着一层霜花的秋叶 (© sagarmanis/Getty Images)](https://cn.bing.com/th?id=OHR.FrostLeaves_ZH-CN6851974281_UHD.jpg) 
