@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-12-07 | [孚日山脉上的国王城堡，法国阿尔萨斯 (© Leonid Andronov/Shutterstock)](https://cn.bing.com/th?id=OHR.Koenigsbourg_ZH-CN7675452866_UHD.jpg) 
+
 2021-12-06 | [薄雾中的格拉斯顿伯里托尔，英格兰萨默塞特郡 (© DEEPOL by plainpicture/Adam Burton)](https://cn.bing.com/th?id=OHR.MistyTor_ZH-CN7520952555_UHD.jpg) 
 
 2021-12-05 | [夜幕下的萨尔察赫河，奥地利萨尔茨堡 (© MacEaton/Alamy)](https://cn.bing.com/th?id=OHR.SalzburgKrampus_ZH-CN7355658592_UHD.jpg) 
