@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-12-09 | [蓝山国家公园里的萤火虫，澳大利亚 (© Leelakajonkij/Getty Images)](https://cn.bing.com/th?id=OHR.GlowWormBMNP_ZH-CN9173680006_UHD.jpg) 
+
 2021-12-08 | [有着丰富石化木材的石化林国家公园，美国亚利桑那州 (© Ian Shive/Tandem Stills + Motion)](https://cn.bing.com/th?id=OHR.PFNPAZ_ZH-CN7929165864_UHD.jpg) 
 
 2021-12-07 | [孚日山脉上的国王城堡，法国阿尔萨斯 (© Leonid Andronov/Shutterstock)](https://cn.bing.com/th?id=OHR.Koenigsbourg_ZH-CN7675452866_UHD.jpg) 
