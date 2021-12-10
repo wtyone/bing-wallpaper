@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-12-10 | [北极狐，挪威多弗勒山-松达尔国家 (© Andy Trowbridge/Minden Pictures)](https://cn.bing.com/th?id=OHR.FoxDovrefjell_ZH-CN9554491452_UHD.jpg) 
+
 2021-12-09 | [蓝山国家公园里的萤火虫，澳大利亚 (© Leelakajonkij/Getty Images)](https://cn.bing.com/th?id=OHR.GlowWormBMNP_ZH-CN9173680006_UHD.jpg) 
 
 2021-12-08 | [有着丰富石化木材的石化林国家公园，美国亚利桑那州 (© Ian Shive/Tandem Stills + Motion)](https://cn.bing.com/th?id=OHR.PFNPAZ_ZH-CN7929165864_UHD.jpg) 
