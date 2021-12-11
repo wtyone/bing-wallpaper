@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-12-11 | [珠穆朗玛峰的影子，尼泊尔喜马拉雅西部 (© Kent Karvey/KH Films, Inc./Tandem Stills + Motion)](https://cn.bing.com/th?id=OHR.ShadowEverest_ZH-CN9951649290_UHD.jpg) 
+
 2021-12-10 | [北极狐，挪威多弗勒山-松达尔国家 (© Andy Trowbridge/Minden Pictures)](https://cn.bing.com/th?id=OHR.FoxDovrefjell_ZH-CN9554491452_UHD.jpg) 
 
 2021-12-09 | [蓝山国家公园里的萤火虫，澳大利亚 (© Leelakajonkij/Getty Images)](https://cn.bing.com/th?id=OHR.GlowWormBMNP_ZH-CN9173680006_UHD.jpg) 
