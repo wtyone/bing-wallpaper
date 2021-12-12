@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-12-12 | [别致的柳条田野，西班牙Cañamares (© David Santiago Garcia/Alamy)](https://cn.bing.com/th?id=OHR.WickerCultivation_ZH-CN0310713697_UHD.jpg) 
+
 2021-12-11 | [珠穆朗玛峰的影子，尼泊尔喜马拉雅西部 (© Kent Karvey/KH Films, Inc./Tandem Stills + Motion)](https://cn.bing.com/th?id=OHR.ShadowEverest_ZH-CN9951649290_UHD.jpg) 
 
 2021-12-10 | [北极狐，挪威多弗勒山-松达尔国家 (© Andy Trowbridge/Minden Pictures)](https://cn.bing.com/th?id=OHR.FoxDovrefjell_ZH-CN9554491452_UHD.jpg) 
