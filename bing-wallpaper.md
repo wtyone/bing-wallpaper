@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2021-12-14 | [伫立枝头的旅鸫鸟，加拿大 (© marcophotos/Getty Images)](https://cn.bing.com/th?id=OHR.AmericanRobin_ZH-CN0667508209_UHD.jpg) 
+
 2021-12-13 | [暮色中的面包山和老城区，厄瓜多尔基多 (© Karol Kozlowski/plainpicture)](https://cn.bing.com/th?id=OHR.ElPanecilloHill_ZH-CN0527709139_UHD.jpg) 
 
 2021-12-12 | [别致的柳条田野，西班牙Cañamares (© David Santiago Garcia/Alamy)](https://cn.bing.com/th?id=OHR.WickerCultivation_ZH-CN0310713697_UHD.jpg) 
