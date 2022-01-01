@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-01-01 | [睡在海滩上的竖琴海豹，纽约长岛 (© Vicki Jauron, Babylon and Beyond Photography/Getty Images)](https://cn.bing.com/th?id=OHR.JonesBeachHarpSeal_ZH-CN9584238333_UHD.jpg) 
+
 2021-12-31 | [跨年夜的篝火晚会，冰岛雷克雅未克 (© Ragnar Th Sigurdsson/Alamy)](https://cn.bing.com/th?id=OHR.IcelandBonfire_ZH-CN9270966209_UHD.jpg) 
 
 2021-12-30 | [星空下的灯塔，德国Westerhever镇 (© Sandra Bartocha/Minden Pictures)](https://cn.bing.com/th?id=OHR.WesterheverLight_ZH-CN6827035695_UHD.jpg) 
