@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-01-11 | [爬上柳树枝头的豪猪，美国阿拉斯加 (© Design Pics/Danita Delimont)](https://cn.bing.com/th?id=OHR.PorcupineWillow_ZH-CN0280041973_UHD.jpg) 
+
 2022-01-10 | [在高地陶恩山脉的滑雪旅行，奥地利巴德加斯坦 (© RooM the Agency/Alamy)](https://cn.bing.com/th?id=OHR.SkiTouring_ZH-CN0237169285_UHD.jpg) 
 
 2022-01-09 | [正在晾晒的大米，孟加拉国达卡 (© Amazing Aerial Agency/Offset by Shutterstock)](https://cn.bing.com/th?id=OHR.RiceBangladesh_ZH-CN0196473460_UHD.jpg) 
