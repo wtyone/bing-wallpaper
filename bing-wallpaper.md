@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-01-15 | [苏阿海沟，萨摩亚乌波卢岛南海岸 (© Chris McLennan/Alamy)](https://cn.bing.com/th?id=OHR.BigHole_ZH-CN2671071218_UHD.jpg) 
+
 2022-01-14 | [通往萨卡洛布拉湾的路，西班牙马约卡岛 (© Tolo Balaguer/agefotostock)](https://cn.bing.com/th?id=OHR.SaCalobra_ZH-CN0945855556_UHD.jpg) 
 
 2022-01-13 | [搁浅船只上空的极光，格陵兰岛塔西拉克 (© Shane P. White/Minden Pictures)](https://cn.bing.com/th?id=OHR.TasiilaqAurora_ZH-CN0330057121_UHD.jpg) 
