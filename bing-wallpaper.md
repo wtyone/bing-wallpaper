@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-01-17 | [莱达尔湖, 英格兰坎布里亚郡湖区 (© Tranquillian1/iStock/Getty Images Plus)](https://cn.bing.com/th?id=OHR.RydalWater_ZH-CN2787617470_UHD.jpg) 
+
 2022-01-16 | [农场上晾晒的红辣椒，孟加拉国博格拉县 (© Amazing Aerial Agency/Offset/Shutterstock)](https://cn.bing.com/th?id=OHR.BoguraChili_ZH-CN2707755390_UHD.jpg) 
 
 2022-01-15 | [苏阿海沟，萨摩亚乌波卢岛南海岸 (© Chris McLennan/Alamy)](https://cn.bing.com/th?id=OHR.BigHole_ZH-CN2671071218_UHD.jpg) 
