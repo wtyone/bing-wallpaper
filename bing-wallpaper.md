@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-01-21 | [草丛中的母狮和它的幼崽，南非 (© Andrew Coleman/Getty Images)](https://cn.bing.com/th?id=OHR.HuggingDay_ZH-CN2984681593_UHD.jpg) 
+
 2022-01-20 | [格雷厄姆海峡的阿德利企鹅，南极洲南极半岛 (© Nick Garbutt/Minden Pictures)](https://cn.bing.com/th?id=OHR.GrahamAdelie_ZH-CN2945763969_UHD.jpg) 
 
 2022-01-19 | [克卢恩国家公园保护区的山脉和冰川，加拿大育空地区 (© Design Pics Inc/Alamy)](https://cn.bing.com/th?id=OHR.SaintElias_ZH-CN2861097596_UHD.jpg) 
