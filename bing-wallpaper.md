@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-01-29 | [加勒比海的片脑纹珊瑚，开曼群岛 (© Alex Mustard/Minden Pictures)](https://cn.bing.com/th?id=OHR.BrainCoral_ZH-CN8354100992_UHD.jpg) 
+
 2022-01-28 | [正在狩猎的短耳鸮，英格兰林肯郡 (© Ben Hall/Minden Pictures)](https://cn.bing.com/th?id=OHR.WinteringFowl_ZH-CN8158075445_UHD.jpg) 
 
 2022-01-27 | [珀斯附近海域的蓝斑条尾魟，澳大利亚 (© Jeff Rotman/Minden Pictures)](https://cn.bing.com/th?id=OHR.RibbontailStingray_ZH-CN3248204214_UHD.jpg) 
