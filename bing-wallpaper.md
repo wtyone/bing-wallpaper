@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-02-01 | [寓意幸福和团圆的春节灯笼，中国 (© d3sign/Moment/Getty Images)](https://cn.bing.com/th?id=OHR.ChineseNewYear_ZH-CN5844255626_UHD.jpg) 
+
 2022-01-31 | [烟花绽放的除夕夜，中国 (© MediaProduction/E+/Getty Images)](https://cn.bing.com/th?id=OHR.ChineseNewYearEve_ZH-CN1901922324_UHD.jpg) 
 
 2022-01-30 | [厄尔士山脉上的光晕，德国萨克森州 (© Martin Ruegner/Getty Images)](https://cn.bing.com/th?id=OHR.WinterHalo_ZH-CN0666553211_UHD.jpg) 
