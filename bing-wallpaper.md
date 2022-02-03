@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-02-03 | [Corjuem堡垒，印度果阿邦 (© Ingvar Kuznetsov/Shutterstock)](https://cn.bing.com/th?id=OHR.FortCorjuem_ZH-CN7295613217_UHD.jpg) 
+
 2022-02-02 | [阿尔卑斯旱獭，奥地利陶恩山国家公园 (© Misja Smits/Minden Pictures)](https://cn.bing.com/th?id=OHR.GHDMarmot_ZH-CN5983212280_UHD.jpg) 
 
 2022-02-01 | [寓意幸福和团圆的春节灯笼，中国 (© d3sign/Moment/Getty Images)](https://cn.bing.com/th?id=OHR.ChineseNewYear_ZH-CN5844255626_UHD.jpg) 
