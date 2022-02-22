@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-02-22 | [两只双峰骆驼 (© Nurlan Kulcha/Alamy)](https://cn.bing.com/th?id=OHR.BactrianCamels_ZH-CN1072425996_UHD.jpg) 
+
 2022-02-21 | [哈德良长城上空的北极光，英格兰诺森伯兰郡 (© Guy Edwardes/NPL/Minden Pictures)](https://cn.bing.com/th?id=OHR.SycamoreStars_ZH-CN0996978485_UHD.jpg) 
 
 2022-02-20 | [在海洋里畅游的座头鲸和海豚，美国夏威夷州 (© drewsulockcreations/Getty Images)](https://cn.bing.com/th?id=OHR.WhalesDolphins_ZH-CN0636695997_UHD.jpg) 
