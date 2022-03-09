@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-03-09 | [纳加尔霍雷国家公园的孔雀，印度卡纳塔克邦 (© Vivek BR/Shutterstock)](https://cn.bing.com/th?id=OHR.PeacockNagarahole_ZH-CN7404674152_UHD.jpg) 
+
 2022-03-08 | [蒂内河畔圣艾蒂安小镇，法国阿尔卑斯省  (© CAVALIER Michel/hemis.fr/Alamy Stock Photo)](https://cn.bing.com/th?id=OHR.Mercantour_ZH-CN7208180454_UHD.jpg) 
 
 2022-03-07 | [以新西兰南岛奥拉基/库克山国家公园为背景的特卡波湖 (© Sophie Dover/Getty Images)](https://cn.bing.com/th?id=OHR.NZTekapo_ZH-CN6919300257_UHD.jpg) 
