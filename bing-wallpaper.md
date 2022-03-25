@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-03-25 | [劳特布龙嫩山谷，瑞士阿尔卑斯山 (© Leonid Andronov/Getty Images)](https://cn.bing.com/th?id=OHR.Rivendell_ZH-CN6669549862_UHD.jpg) 
+
 2022-03-24 | [小窝中安睡的欧亚红松鼠，苏格兰高地 (© Neil Anderson/Minden Pictures)](https://cn.bing.com/th?id=OHR.SquirrelNesting_ZH-CN7673817247_UHD.jpg) 
 
 2022-03-23 | [雷暴下的大峡谷国家公园，亚利桑那州 (© spkeelin/Getty Images)](https://cn.bing.com/th?id=OHR.GCThunderstorm_ZH-CN7535350453_UHD.jpg) 
