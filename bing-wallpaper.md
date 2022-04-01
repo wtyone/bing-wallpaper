@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-04-01 | [哈瓦泰姬陵，印度拉贾斯坦邦，斋浦尔市 (© Mazur Travel/Shutterstock)](https://cn.bing.com/th?id=OHR.HawaMahalJaipur_ZH-CN3863273823_UHD.jpg) 
+
 2022-03-31 | [埃菲尔铁塔，法国巴黎 (© Susanne Kremer/eStock Photo)](https://cn.bing.com/th?id=OHR.AnniEiffel_ZH-CN8273124420_UHD.jpg) 
 
 2022-03-30 | [黑白相间的腰带盖洛韦牛，苏格兰 (© JohnFScott/Getty Images)](https://cn.bing.com/th?id=OHR.BeltedGalloway_ZH-CN8570849064_UHD.jpg) 
