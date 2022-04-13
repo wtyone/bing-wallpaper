@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-04-13 | [森林中的结香花，日本 (© nattya3714/Getty Images)](https://cn.bing.com/th?id=OHR.Mitsumata_ZH-CN9794271032_UHD.jpg) 
+
 2022-04-12 | [从国际空间站拍摄到的地球上方的渐亏凸月 (© NASA)](https://cn.bing.com/th?id=OHR.WaningGibbous_ZH-CN9648865417_UHD.jpg) 
 
 2022-04-11 | [卷曲的蕨菜叶，加拿大魁北克 (© Marianna Armata/Getty Images)](https://cn.bing.com/th?id=OHR.FernFronds_ZH-CN9338280267_UHD.jpg) 
