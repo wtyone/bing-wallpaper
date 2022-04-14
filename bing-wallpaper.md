@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-04-14 | [科罗拉多河上的马蹄湾，美国亚利桑那州 (© Michael Dunn/Getty Images)](https://cn.bing.com/th?id=OHR.AZBend_ZH-CN9943469006_UHD.jpg) 
+
 2022-04-13 | [森林中的结香花，日本 (© nattya3714/Getty Images)](https://cn.bing.com/th?id=OHR.Mitsumata_ZH-CN9794271032_UHD.jpg) 
 
 2022-04-12 | [从国际空间站拍摄到的地球上方的渐亏凸月 (© NASA)](https://cn.bing.com/th?id=OHR.WaningGibbous_ZH-CN9648865417_UHD.jpg) 
