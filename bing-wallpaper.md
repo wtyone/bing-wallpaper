@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-04-22 | [卡鲁拉国家公园里的小湖，爱沙尼亚 (© Sven Zacek/Minden Pictures)](https://cn.bing.com/th?id=OHR.EarthDay2022_ZH-CN5733809629_UHD.jpg) 
+
 2022-04-21 | [在公路上吃草的绵羊，冰岛 (© Matthew Kuhns/Tandem Stills + Motion)](https://cn.bing.com/th?id=OHR.IcelandicSummer_ZH-CN1779278033_UHD.jpg) 
 
 2022-04-20 | [两只躲在妈妈尾羽下的疣鼻小天鹅，纽约长岛 (© Vicki Jauron/Getty Images)](https://cn.bing.com/th?id=OHR.MuteSwan_ZH-CN1554957153_UHD.jpg) 
