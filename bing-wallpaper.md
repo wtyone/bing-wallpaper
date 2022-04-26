@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-04-26 | [下莱茵省的胡内城堡，法国阿尔萨斯大区 (© Leonid Andronov/Alamy)](https://cn.bing.com/th?id=OHR.Hunebourg_ZH-CN6038786751_UHD.jpg) 
+
 2022-04-25 | [圣安德鲁斯湾岸边的三只王企鹅，南乔治亚岛 (© Paul Souders/Getty Images)](https://cn.bing.com/th?id=OHR.ThreeKings_ZH-CN5954425982_UHD.jpg) 
 
 2022-04-24 | [半穹顶景观点上空的银河，优胜美地国家公园，加利福尼亚州 (© Cory Marshall/Tandem Stills + Motion)](https://cn.bing.com/th?id=OHR.YosemiteNightSky_ZH-CN5864740024_UHD.jpg) 
