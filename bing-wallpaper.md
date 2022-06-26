@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-06-26 | [一只正在树上睡觉的考拉 (© Anton Rogozin/Getty Images)](https://cn.bing.com/th?id=OHR.KoalaSleeping_ZH-CN8369657308_UHD.jpg) 
+
 2022-06-25 | [卡特迈国家公园和保护区的棕熊妈妈和幼崽，阿拉斯加 (© Suzi Eszterhas/Minden Pictures)](https://cn.bing.com/th?id=OHR.BBMomCub_ZH-CN7715738841_UHD.jpg) 
 
 2022-06-24 | [潜水员探索文图拉斯港附近的水下天然井，墨西哥 (© Extreme Photographer/Getty Images)](https://cn.bing.com/th?id=OHR.CenoteDiver_ZH-CN7334440742_UHD.jpg) 
