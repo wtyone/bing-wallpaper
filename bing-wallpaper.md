@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-07-08 | [普雷维利峡谷里的河流和棕榈树森林，希腊克里特岛 (© borchee/Getty Images)](https://cn.bing.com/th?id=OHR.PreveliGorge_ZH-CN3109665395_UHD.jpg) 
+
 2022-07-07 | [哈萨塔角灯塔，佛罗伦萨，俄勒冈州 (© Tom Schwabel/Tandem Stills + Motion)](https://cn.bing.com/th?id=OHR.HecetaHead_ZH-CN2813876594_UHD.jpg) 
 
 2022-07-06 | [一对大西洋海雀在接吻，设得兰群岛，苏格兰 (© Vince Burton/Minden Pictures)](https://cn.bing.com/th?id=OHR.KissingPuffins_ZH-CN2578608262_UHD.jpg) 
