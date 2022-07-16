@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-07-16 | [向日葵上的金翅雀，美国南卡罗来纳州 (© Teresa Kopec/Getty Images)](https://cn.bing.com/th?id=OHR.AmericanGoldfinch_ZH-CN2996912015_UHD.jpg) 
+
 2022-07-15 | [阿罗内镇的村落，意大利翁布里亚大区 (© Maurizio Rellini/eStock Photo)](https://cn.bing.com/th?id=OHR.Arrone_ZH-CN2794175618_UHD.jpg) 
 
 2022-07-14 | [爱丽丝镇附近水域中的柠檬鲨宝宝，巴哈马比米尼岛 (© Ken Kiefer 2/Getty Images)](https://cn.bing.com/th?id=OHR.BabyLemons_ZH-CN4212701834_UHD.jpg) 
