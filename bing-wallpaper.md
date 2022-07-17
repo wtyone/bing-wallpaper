@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-07-17 | [北狼丘里的"波浪谷"，美国亚利桑那州 (© Dennis Frates/Alamy)](https://cn.bing.com/th?id=OHR.CoyoteButtes_ZH-CN3166159419_UHD.jpg) 
+
 2022-07-16 | [向日葵上的金翅雀，美国南卡罗来纳州 (© Teresa Kopec/Getty Images)](https://cn.bing.com/th?id=OHR.AmericanGoldfinch_ZH-CN2996912015_UHD.jpg) 
 
 2022-07-15 | [阿罗内镇的村落，意大利翁布里亚大区 (© Maurizio Rellini/eStock Photo)](https://cn.bing.com/th?id=OHR.Arrone_ZH-CN2794175618_UHD.jpg) 
