@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-08-08 | [圣埃尔姆附近的潘塔留岛鸟瞰图，西班牙马略卡岛 (© Dimitri Weber/Azing航空公司)](https://cn.bing.com/th?id=OHR.EsPantaleu_ZH-CN8612029580_UHD.jpg) 
+
 2022-08-07 | [杭州西湖的古典中国园林 (© DANNY HU/Getty Images)](https://cn.bing.com/th?id=OHR.theBeginningofAutumn2022_ZH-CN9413449297_UHD.jpg) 
 
 2022-08-06 | [旧金山湾的盐滩 (© Jeffrey Lewis/Tandem Stills + Motion)](https://cn.bing.com/th?id=OHR.SFSaltFlats_ZH-CN7261637239_UHD.jpg) 
