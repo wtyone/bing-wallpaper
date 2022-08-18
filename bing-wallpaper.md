@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-08-18 | [哥德堡群岛的岸边，瑞典 (© Martin Wahlborg/Getty Images)](https://cn.bing.com/th?id=OHR.SourHerring_ZH-CN4136738467_UHD.jpg) 
+
 2022-08-17 | [大自然的水族馆中的水下景观，巴西 (© Michel Roggo/Minden Pictures)](https://cn.bing.com/th?id=OHR.AquarioNatural_ZH-CN3886634374_UHD.jpg) 
 
 2022-08-16 | [夕阳下的大白鲨过山车，美国新泽西州 (© John Van Decker/Alamy)](https://cn.bing.com/th?id=OHR.GreatWhiteRoller_ZH-CN1541809088_UHD.jpg) 
