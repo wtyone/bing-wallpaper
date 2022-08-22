@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-08-22 | [南佛罗里达的一只穴小鸮雏鸟和一只成年穴小鸮，美国 (© Carlos Carreno/Getty Images)](https://cn.bing.com/th?id=OHR.TenderMoment_ZH-CN5447705408_UHD.jpg) 
+
 2022-08-21 | [加利西亚省科斯塔达莫尔特的灯塔，西班牙 (© Carlos Fernandez/Getty Images)](https://cn.bing.com/th?id=OHR.CostadaMorte_ZH-CN5219249535_UHD.jpg) 
 
 2022-08-20 | [西班牙阿斯图里亚斯省穆涅略斯自然保护区的蜂箱 (© ABB Photo/Shutterstock)](https://cn.bing.com/th?id=OHR.BearProof_ZH-CN4950171791_UHD.jpg) 
