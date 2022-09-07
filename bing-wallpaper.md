@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-09-07 | [英格兰怀特岛上的尼德尔斯白垩岩石和19世纪的灯塔。 (© CBCK Christine/iStock/Getty Images Plus)](https://cn.bing.com/th?id=OHR.TheNeedles_ZH-CN6578835963_UHD.jpg) 
+
 2022-09-06 | [叼着蘑菇的红松鼠 (© Michael Quinton/Minden Pictures)](https://cn.bing.com/th?id=OHR.SquirrelMushroom_ZH-CN2854383605_UHD.jpg) 
 
 2022-09-05 | [北魁北克的公路，加拿大 (© Posnov/Getty Images)](https://cn.bing.com/th?id=OHR.TaigaRoad_ZH-CN2567537158_UHD.jpg) 
