@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-09-14 | [大理石峡谷中横跨科罗拉多河的纳瓦霍桥，美国亚利桑那州北部  (© trekandshoot/Alamy)](https://cn.bing.com/th?id=OHR.MarbleCanyon_ZH-CN1066862981_UHD.jpg) 
+
 2022-09-13 | [大沙丘国家公园和保护区，美国科罗拉多州 (© Y Paudel/Getty Images)](https://cn.bing.com/th?id=OHR.GSDNPest_ZH-CN0818304791_UHD.jpg) 
 
 2022-09-12 | [栗耳簇舌巨嘴鸟，巴西潘塔纳尔保护区里 (© Ana Gram/Shutterstock)](https://cn.bing.com/th?id=OHR.Aracari_ZH-CN0383753817_UHD.jpg) 
