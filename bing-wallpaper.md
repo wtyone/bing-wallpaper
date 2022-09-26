@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-09-26 | [两头穿越苏西特纳河的驯鹿，美国阿拉斯加 (© Tim Plowden/Alamy)](https://cn.bing.com/th?id=OHR.SusitnaRiver_ZH-CN2317772890_UHD.jpg) 
+
 2022-09-25 | [亚马逊河鸟瞰图，巴西 (© Curioso.Photography/Shutterstock)](https://cn.bing.com/th?id=OHR.AmazonMangroves_ZH-CN2154443859_UHD.jpg) 
 
 2022-09-24 | [阿卡迪亚��家公园上空的银河系，美国缅因州 (© Harry Collins/Getty Images)](https://cn.bing.com/th?id=OHR.DarkSkyAcadia_ZH-CN1827511700_UHD.jpg) 
