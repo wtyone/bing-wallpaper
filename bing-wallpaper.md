@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-10-01 | [山上的日出，河北蔚县 (© zhao zhenhao/Getty Images)](https://cn.bing.com/th?id=OHR.NationalDay2022_ZH-CN3861603311_UHD.jpg) 
+
 2022-09-30 | [在新湾潜水的南露脊鲸，阿根廷瓦尔德斯半岛 (© Gabriel Rojo/Minden Pictures)](https://cn.bing.com/th?id=OHR.EubalaenaAustralis_ZH-CN3366455170_UHD.jpg) 
 
 2022-09-29 | [约翰斯顿峡谷，加拿大班夫国家公园 (© Jason Hatfield/TANDEM Stills + Motion)](https://cn.bing.com/th?id=OHR.JohnstonWater_ZH-CN3121890365_UHD.jpg) 
