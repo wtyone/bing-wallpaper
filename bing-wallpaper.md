@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2022-12-02 | [特里卡基拉河三角洲，阿拉斯加州克拉克湖国家公园，美国 (© Dawn Wilson Photography/Getty Images)](https://cn.bing.com/th?id=OHR.BraidedRiverDelta_ZH-CN3352462511_UHD.jpg) 
+
 2022-12-01 | [江泽民逝世 (© Luca Flor/Shutterstock)](https://cn.bing.com/th?id=OHR.QingmingCandle2020_ZH-CN6775701680_UHD.jpg) 
 
 2022-11-30 | [罗维尼老城，克罗地亚 (© trabantos/Shutterstock)](https://cn.bing.com/th?id=OHR.RovinjCroatia_ZH-CN5459110500_UHD.jpg) 
