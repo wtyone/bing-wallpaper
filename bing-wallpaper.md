@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2024-11-30 | [基尔亨城堡倒映在奥湖中，阿盖尔-比特郡，苏格兰 (© Tom Mackie/plainpicture)](https://cn.bing.com/th?id=OHR.KilchurnAutumn_ZH-CN2547959725_UHD.jpg) 
+
 2024-11-29 | [圣米歇尔山，诺曼底，法国 (© Captain Skyhigh/Getty Images)](https://cn.bing.com/th?id=OHR.MtStMichel_ZH-CN1232662142_UHD.jpg) 
 
 2024-11-28 | [日落时分风暴渐渐��散，阿西尼博因山省立公园，加拿大 (© Jeff Lewis/TANDEM Stills + Motion)](https://cn.bing.com/th?id=OHR.AssiniboineTS_ZH-CN9936042562_UHD.jpg) 
