@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-07-06 | [锡拉库萨的日落，西西里岛，意大利 (© Balate Dorin/Getty Images)](https://cn.bing.com/th?id=OHR.SyracuseItaly_ZH-CN1001695972_UHD.jpg) 
+
 2026-07-05 | [瓦朗索勒高原的��衣草行，普罗旺斯，法国 (© Robert Harding/Shutterstock)](https://cn.bing.com/th?id=OHR.LavenderRows_ZH-CN0676810895_UHD.jpg) 
 
 2026-07-04 | [凯泽斯堡，阿尔萨斯，法国 (© Federica Gentile/Getty Images)](https://cn.bing.com/th?id=OHR.KaysersbergVillage_ZH-CN0445080679_UHD.jpg) 
