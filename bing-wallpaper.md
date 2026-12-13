@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-13 | [夕阳下的冰岛马 (© Jude Limage/Getty Images)](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg) 
+
 2026-12-12 | [一品红植株 (© egiadone/Getty Images)](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg) 
 
 2026-12-10 | [黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg) 
