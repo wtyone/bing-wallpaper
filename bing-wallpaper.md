@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-17 | [第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg) 
+
 2026-12-16 | [日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy)](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg) 
 
 2026-12-14 | [暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg) 
