@@ -5,6 +5,7 @@ import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
+import java.time.LocalDate;
 import java.time.YearMonth;
 import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
@@ -15,7 +16,6 @@ import java.util.TreeMap;
 import java.util.stream.Collectors;
 
 final class Gallery {
-    private static final String ACTION = "https://github.com/wtyone/Bing-Wallpaper/actions/workflows/daily.yml";
     private static final DateTimeFormatter MONTH = DateTimeFormatter.ofPattern("uuuu/MM");
 
     private Gallery() {}
@@ -28,19 +28,11 @@ final class Gallery {
                 image -> YearMonth.parse(image.getDate().substring(0, 7)), TreeMap::new, Collectors.toList()));
         List<YearMonth> keys = new ArrayList<>(months.keySet());
         StringBuilder home = new StringBuilder();
-        home.append(photo(latest, "100%", true)).append("\n\n<p align=\"center\"><strong>")
-            .append(caption(latest)).append("</strong><br><sub>").append(latest.getDate());
-        int credit = latest.getDesc().indexOf('©');
-        if (credit >= 0) {
-            home.append(" · ").append(escape(latest.getDesc().substring(credit).replaceFirst("[)）]\\s*$", "")));
-        }
-        home.append(" · ").append(download(latest)).append("</sub></p>\n\n")
-            .append("<p align=\"center\"><a href=\"#recent\">最近更新</a>　")
-            .append("<a href=\"#history\">历史上的今天</a>　<a href=\"#archive\">按月浏览</a></p>\n\n");
-
-        int count = Math.min(30, sorted.size() - 1);
-        home.append("<a id=\"recent\"></a>\n\n### 最近更新\n\n");
-        gallery(home, sorted.subList(1, count + 1));
+        home.append("### 今日更新\n\n").append(photo(latest, true)).append("\n\n<p align=\"center\">")
+            .append(caption(latest)).append("<br><sub>").append(latest.getDate())
+            .append(" · ").append(download(latest)).append("</sub></p>\n\n")
+            .append("<p align=\"center\"><a href=\"#history\">历史上的今天</a>　")
+            .append("<a href=\"#recent\">最近更新</a>　<a href=\"#archive\">按月浏览</a></p>\n\n");
 
         List<Images> history = sorted.stream()
                 .filter(i -> !i.getDate().startsWith(latest.getDate().substring(0, 4)))
@@ -50,8 +42,21 @@ final class Gallery {
         if (history.isEmpty()) {
             home.append("往年这一天还没有收录壁纸。\n\n");
         } else {
-            gallery(home, history);
+            gallery(home, history, 2);
         }
+
+        // The cover already shows the latest day of the 30-day window.
+        LocalDate firstDay = LocalDate.parse(latest.getDate()).minusDays(29);
+        List<Images> recent = sorted.stream().skip(1)
+                .filter(i -> !LocalDate.parse(i.getDate()).isBefore(firstDay))
+                .collect(Collectors.toList());
+        home.append("<a id=\"recent\"></a>\n\n### 最近更新 · 近 30 天\n\n");
+        if (recent.isEmpty()) {
+            home.append("近 30 天暂无其他更新。\n\n");
+        } else {
+            gallery(home, recent, 2);
+        }
+
         home.append("<a id=\"archive\"></a>\n\n### 按月浏览 · ").append(sorted.size()).append(" 张\n\n");
         for (int year = keys.get(keys.size() - 1).getYear(); year >= keys.get(0).getYear(); year--) {
             int total = 0;
@@ -60,15 +65,15 @@ final class Gallery {
                 YearMonth month = YearMonth.of(year, m);
                 if (months.containsKey(month)) {
                     total += months.get(month).size();
-                    links.add("[" + m + " 月](archives/" + month.format(MONTH) + ".md)");
+                    links.add("<a href=\"archives/" + month.format(MONTH) + ".md\">" + m + " 月</a>");
                 }
             }
             if (total > 0) {
-                home.append("**").append(year).append(" 年 · ").append(total).append(" 张**  \n")
-                    .append(String.join(" · ", links)).append("\n\n");
+                home.append("**").append(year).append(" 年 · ").append(total).append(" 张**\n\n");
+                table(home, links, 3);
             }
         }
-        home.append("[完整记录与版权](bing-wallpaper.md) · [更新状态](").append(ACTION).append(")\n");
+        home.append("[壁纸索引](bing-wallpaper.md)\n");
         save(Paths.get("README.md"), home);
         for (int i = 0; i < keys.size(); i++) {
             YearMonth month = keys.get(i);
@@ -78,43 +83,38 @@ final class Gallery {
             StringBuilder page = new StringBuilder("### ");
             page.append(month.getYear()).append(" 年 ").append(month.getMonthValue()).append(" 月 · ")
                 .append(months.get(month).size()).append(" 张\n\n").append(nav).append("\n\n");
-            gallery(page, months.get(month));
-            page.append(nav).append("\n\n[完整记录与版权](../../bing-wallpaper.md)\n");
+            gallery(page, months.get(month), 3);
+            page.append(nav).append("\n\n[壁纸索引](../../bing-wallpaper.md)\n");
             save(Paths.get("archives", month.format(MONTH) + ".md"), page);
         }
     }
 
-    private static void gallery(StringBuilder out, List<Images> images) {
-        for (int start = 0; start < images.size(); start += 6) {
-            int end = Math.min(start + 6, images.size());
-            if (start > 0) {
-                out.append("<details><summary>").append(images.get(start).getDate());
-                if (end > start + 1) out.append(" 至 ").append(images.get(end - 1).getDate());
-                out.append(" · ").append(end - start).append(" 张</summary>\n\n");
-            }
-            out.append("<table>\n");
-            for (int i = start; i < end; i += 2) {
-                out.append("<tr>\n");
-                for (int j = i; j < Math.min(i + 2, end); j++) {
-                    Images image = images.get(j);
-                    boolean single = i + 1 == end;
-                    out.append(single ? "<td colspan=\"2\"" : "<td width=\"50%\"")
-                       .append(" align=\"center\" valign=\"top\">")
-                       .append(photo(image, single ? "50%" : "100%", false))
-                       .append("<br>").append(caption(image)).append("<br><sub>")
-                       .append(image.getDate()).append(" · ").append(download(image)).append("</sub></td>\n");
-                }
-                out.append("</tr>\n");
-            }
-            out.append("</table>\n\n");
-            if (start > 0) out.append("</details>\n\n");
+    private static void gallery(StringBuilder out, List<Images> images, int columns) {
+        List<String> cells = new ArrayList<>();
+        for (Images image : images) {
+            cells.add(photo(image, false) + "<br>" + caption(image) + "<br><sub>"
+                    + image.getDate() + " · " + download(image) + "</sub>");
         }
+        table(out, cells, columns);
     }
 
-    private static String photo(Images image, String width, boolean large) {
+    private static void table(StringBuilder out, List<String> cells, int columns) {
+        out.append("<table>\n");
+        for (int i = 0; i < cells.size(); i += columns) {
+            out.append("<tr>\n");
+            for (int j = i; j < i + columns; j++) {
+                out.append("<td align=\"center\" valign=\"top\" width=\"").append(100 / columns)
+                   .append("%\">").append(j < cells.size() ? cells.get(j) : "").append("</td>\n");
+            }
+            out.append("</tr>\n");
+        }
+        out.append("</table>\n\n");
+    }
+
+    private static String photo(Images image, boolean large) {
         String url = escape(image.getUrl());
-        return "<a href=\"" + url + "\"><img width=\"" + width
-                + "\" src=\"" + url + (large ? "&amp;w=1600" : "&amp;w=960&amp;h=540&amp;rs=1&amp;c=4")
+        return "<a href=\"" + url + "\"><img width=\"100%\" src=\"" + url
+                + (large ? "&amp;w=1600" : "&amp;w=960&amp;h=540&amp;rs=1&amp;c=4")
                 + "\" alt=\"" + caption(image) + "\"></a>";
     }
 
@@ -123,7 +123,7 @@ final class Gallery {
     }
 
     private static String caption(Images image) {
-        return escape(image.getDesc().replaceFirst("\\s*[(（]\\s*(?:©|\\x{FFFD}+).*$", ""));
+        return escape(image.getDesc().replace(" (\uFFFD\uFFFD ", " (© "));
     }
 
     private static String escape(String text) {
