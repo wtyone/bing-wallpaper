@@ -44,7 +44,7 @@ public class Wallpaper {
         imagesList.set(0,new Images(copyright, enddate, url));
         imagesList = imagesList.stream().distinct().collect(Collectors.toList());
         FileUtils.writeBing(imagesList);
-        FileUtils.writeReadme(imagesList);
+        Gallery.write(imagesList);
 
     }
 

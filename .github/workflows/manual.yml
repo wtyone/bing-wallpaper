@@ -35,14 +35,22 @@ jobs:
     - name: Run Java Application
       run: java -jar target/bing-wallpaper-jar-with-dependencies.jar
     - name: Commit files
+      id: commit
       run: |
          git config --local user.email "wutianyi@gmail.com"
          git config --local user.name "wutianyi"
-         git add README.md
-         git add bing-wallpaper.md
-         git clean -fd
-         git commit -m "update readme.md"
+         git add README.md bing-wallpaper.md archives/
+         if git diff --cached --quiet; then
+           echo "No wallpaper changes, skipping commit and push."
+           exit 0
+         else
+           status=$?
+           if [ "$status" -ne 1 ]; then exit "$status"; fi
+         fi
+         git commit -m "Update wallpaper gallery and archives"
+         echo "changed=true" >> "$GITHUB_OUTPUT"
     - name: Push changes
+      if: steps.commit.outputs.changed == 'true'
       uses:  ad-m/github-push-action@master
       with:
          github_token: ${{ secrets.MY_GIT_TOKEN }}

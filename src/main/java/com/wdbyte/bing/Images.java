@@ -12,22 +12,8 @@ public class Images {
     private String date;
     private String url;
 
-    @Override
-    public String toString() {
-        String smallUrl = url + "&w=384";
-        int credit = desc.lastIndexOf(" (©");
-        String caption = credit > 0 ? desc.substring(0, credit) : desc;
-        caption = caption.replace("|", "&#124;").replace('\n', ' ').replace('\r', ' ');
-        return String.format("![](%s)<br>%s<br>%s [下载 4K](%s)", smallUrl, caption, date, url);
-    }
-
     public String formatMarkdown() {
         return String.format("%s | [%s](%s) ", date, desc, url);
-    }
-
-    public String toLarge() {
-        String smallUrl = url + "&w=1000";
-        return String.format("![](%s)Today: [%s](%s) · [完整历史与版权](bing-wallpaper.md)", smallUrl, desc, url);
     }
 
     public String getDesc() {

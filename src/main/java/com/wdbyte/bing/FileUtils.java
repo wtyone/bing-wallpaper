@@ -6,7 +6,6 @@ import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.nio.file.StandardOpenOption;
 import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.List;
 import java.util.stream.Collectors;
 
@@ -19,7 +18,6 @@ import java.util.stream.Collectors;
  */
 public class FileUtils {
 
-    private static Path readmePath = Paths.get("README.md");
     private static Path bingPath = Paths.get("bing-wallpaper.md");
 
     /**
@@ -64,64 +62,4 @@ public class FileUtils {
             Files.write(bingPath, System.lineSeparator().getBytes(), StandardOpenOption.APPEND);
         }
     }
-
-    /**
-     * 读取 README.md
-     *
-     * @return
-     * @throws IOException
-     */
-    public static List<Images> readReadme() throws IOException {
-        List<String> allLines = Files.readAllLines(readmePath);
-        List<Images> imgList = new ArrayList<>();
-        for (int i = 3; i < allLines.size(); i++) {
-            String content = allLines.get(i);
-            Arrays.stream(content.split("\\|"))
-                .filter(s -> !s.isEmpty())
-                .map(s -> {
-                    int dateStartIndex = s.indexOf("[", 3) + 1;
-                    int urlStartIndex = s.indexOf("(", 4) + 1;
-                    String date = s.substring(dateStartIndex, dateStartIndex + 10);
-                    String url = s.substring(urlStartIndex, s.length() - 1);
-                    return new Images(null, date, url);
-                })
-                .forEach(imgList::add);
-        }
-        return imgList;
-    }
-
-    /**
-     * 写入 README.md
-     *
-     * @param imgList
-     * @throws IOException
-     */
-    public static void writeReadme(List<Images> imgList) throws IOException {
-        if (!Files.exists(readmePath)) {
-            Files.createFile(readmePath);
-        }
-        //List<String> allLines = Files.readAllLines(path);
-        Files.write(readmePath, "## Bing Wallpaper".getBytes());
-        Files.write(readmePath, System.lineSeparator().getBytes(), StandardOpenOption.APPEND);
-        Files.write(readmePath, imgList.get(0).toLarge().getBytes(), StandardOpenOption.APPEND);
-        Files.write(readmePath, System.lineSeparator().getBytes(), StandardOpenOption.APPEND);
-        Files.write(readmePath, "|      |      |      |".getBytes(), StandardOpenOption.APPEND);
-        Files.write(readmePath, System.lineSeparator().getBytes(), StandardOpenOption.APPEND);
-        //Files.write(readmePath, "| ---- | ---- | ---- |".getBytes(), StandardOpenOption.APPEND);
-        Files.write(readmePath, "| :----: | :----: | :----: |".getBytes(), StandardOpenOption.APPEND);
-        Files.write(readmePath, System.lineSeparator().getBytes(), StandardOpenOption.APPEND);
-        int i = 1;
-        for (Images images : imgList) {
-            Files.write(readmePath, ("|" + images.toString()).getBytes(), StandardOpenOption.APPEND);
-            if (i % 3 == 0) {
-                Files.write(readmePath, "|".getBytes(), StandardOpenOption.APPEND);
-                Files.write(readmePath, System.lineSeparator().getBytes(), StandardOpenOption.APPEND);
-            }
-            i++;
-        }
-        if (i % 3 != 1) {
-            Files.write(readmePath, "|".getBytes(), StandardOpenOption.APPEND);
-        }
-    }
-
 }
