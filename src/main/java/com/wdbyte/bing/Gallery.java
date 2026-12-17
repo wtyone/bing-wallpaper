@@ -42,7 +42,7 @@ final class Gallery {
         if (history.isEmpty()) {
             home.append("往年这一天还没有收录壁纸。\n\n");
         } else {
-            gallery(home, history, 2);
+            gallery(home, history, 3);
         }
 
         // The cover already shows the latest day of the 30-day window.
@@ -50,11 +50,11 @@ final class Gallery {
         List<Images> recent = sorted.stream().skip(1)
                 .filter(i -> !LocalDate.parse(i.getDate()).isBefore(firstDay))
                 .collect(Collectors.toList());
-        home.append("<a id=\"recent\"></a>\n\n### 最近更新 · 近 30 天\n\n");
+        home.append("<a id=\"recent\"></a>\n\n### 最近更新\n\n");
         if (recent.isEmpty()) {
-            home.append("近 30 天暂无其他更新。\n\n");
+            home.append("暂无其他更新。\n\n");
         } else {
-            gallery(home, recent, 2);
+            gallery(home, recent, 3);
         }
 
         home.append("<a id=\"archive\"></a>\n\n### 按月浏览 · ").append(sorted.size()).append(" 张\n\n");
@@ -70,7 +70,7 @@ final class Gallery {
             }
             if (total > 0) {
                 home.append("**").append(year).append(" 年 · ").append(total).append(" 张**\n\n");
-                table(home, links, 3);
+                home.append(String.join(" · ", links)).append("\n\n");
             }
         }
         home.append("[壁纸索引](bing-wallpaper.md)\n");
