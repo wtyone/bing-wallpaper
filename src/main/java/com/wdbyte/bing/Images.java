@@ -14,9 +14,11 @@ public class Images {
 
     @Override
     public String toString() {
-        String smallUrl = url + "&pid=hp&w=384&h=216&rs=1&c=4";
-        //return String.format("![](%s)[%s\\| %s](%s)", smallUrl, date, desc, url);
-        return String.format("![](%s)%s [download 4k](%s)", smallUrl, date, url);
+        String smallUrl = url + "&w=384";
+        int credit = desc.lastIndexOf(" (©");
+        String caption = credit > 0 ? desc.substring(0, credit) : desc;
+        caption = caption.replace("|", "&#124;").replace('\n', ' ').replace('\r', ' ');
+        return String.format("![](%s)<br>%s<br>%s [下载 4K](%s)", smallUrl, caption, date, url);
     }
 
     public String formatMarkdown() {
@@ -25,7 +27,7 @@ public class Images {
 
     public String toLarge() {
         String smallUrl = url + "&w=1000";
-        return String.format("![](%s)Today: [%s](%s)", smallUrl, desc, url);
+        return String.format("![](%s)Today: [%s](%s) · [完整历史与版权](bing-wallpaper.md)", smallUrl, desc, url);
     }
 
     public String getDesc() {
