@@ -28,29 +28,24 @@ final class Gallery {
                 image -> YearMonth.parse(image.getDate().substring(0, 7)), TreeMap::new, Collectors.toList()));
         List<YearMonth> keys = new ArrayList<>(months.keySet());
         StringBuilder home = new StringBuilder();
-        home.append("<h1 align=\"center\">Bing 每日壁纸</h1>\n\n")
-            .append("<p align=\"center\"><a href=\"").append(ACTION).append("\"><img src=\"")
-            .append(ACTION).append("/badge.svg\" alt=\"每日更新状态\"></a> ")
-            .append("<img src=\"https://img.shields.io/badge/4K-UHD-12665B\" alt=\"4K UHD\"> ")
-            .append("<img src=\"https://img.shields.io/badge/收录-").append(sorted.size())
-            .append("_张-315B80\" alt=\"收录 ").append(sorted.size()).append(" 张\"></p>\n\n")
-            .append("<p align=\"center\"><a href=\"#archive\">按月浏览</a> · ")
-            .append("<a href=\"bing-wallpaper.md\">完整记录与版权</a></p>\n\n")
-            .append("## 今日壁纸\n\n<p align=\"center\">").append(photo(latest, true))
-            .append("<br><strong>").append(caption(latest)).append("</strong><br>")
+        home.append("![Bing 每日壁纸](assets/cover.svg)\n\n")
+            .append("[按月浏览](#archive)　 / 　[完整记录与版权](bing-wallpaper.md)　 / 　")
+            .append("共 ").append(sorted.size()).append(" 张\n\n")
+            .append(photo(latest, true)).append("\n\n")
+            .append("<h3>").append(caption(latest)).append("</h3>\n\n<sub>")
             .append(latest.getDate());
         int credit = latest.getDesc().indexOf('©');
         if (credit >= 0) {
             home.append(" · ").append(escape(latest.getDesc().substring(credit).replaceFirst("[)）]\\s*$", "")));
         }
-        home.append("<br>").append(download(latest)).append(" · <a href=\"")
-            .append(escape(latest.getUrl())).append("\">查看原图</a></p>\n\n");
+        home.append("　 · 　").append(download(latest)).append("　 · 　<a href=\"")
+            .append(escape(latest.getUrl())).append("\">查看原图</a></sub>\n\n");
 
         List<Images> history = sorted.stream()
                 .filter(i -> !i.getDate().startsWith(latest.getDate().substring(0, 4)))
                 .filter(i -> i.getDate().endsWith(latest.getDate().substring(4)))
                 .collect(Collectors.toList());
-        home.append("## 历史上的今天 · ").append(latest.getDate().substring(5).replace("-", " 月 ")).append(" 日\n\n");
+        home.append("![历年今日](assets/history.svg)\n\n");
         if (history.isEmpty()) {
             home.append("往年这一天还没有收录壁纸。\n\n");
         } else {
@@ -58,11 +53,11 @@ final class Gallery {
         }
         int count = Math.min(30, sorted.size() - 1);
         if (count > 0) {
-            home.append("## 最近 ").append(count).append(" 张\n\n");
+            home.append("![近期影像](assets/recent.svg)\n\n");
             grid(home, sorted.subList(1, count + 1));
         }
 
-        home.append("<a id=\"archive\"></a>\n\n## 按月浏览\n\n");
+        home.append("<a id=\"archive\"></a>\n\n![按月浏览](assets/archive.svg)\n\n");
         for (int year = keys.get(keys.size() - 1).getYear(); year >= keys.get(0).getYear(); year--) {
             int total = 0;
             List<String> links = new ArrayList<>();
@@ -78,13 +73,14 @@ final class Gallery {
                     .append(String.join(" · ", links)).append("\n\n");
             }
         }
+        home.append("[![每日更新状态](").append(ACTION).append("/badge.svg)](").append(ACTION).append(")\n");
         save(Paths.get("README.md"), home);
         for (int i = 0; i < keys.size(); i++) {
             YearMonth month = keys.get(i);
             String nav = "[返回首页](../../README.md) · [全部月份](../../README.md#archive)";
             if (i > 0) nav = "[← " + keys.get(i - 1) + "](../" + keys.get(i - 1).format(MONTH) + ".md) · " + nav;
             if (i + 1 < keys.size()) nav += " · [" + keys.get(i + 1) + " →](../" + keys.get(i + 1).format(MONTH) + ".md)";
-            StringBuilder page = new StringBuilder("# Bing 每日壁纸 · ");
+            StringBuilder page = new StringBuilder("[![Bing 每日壁纸](../../assets/cover.svg)](../../README.md)\n\n### ");
             page.append(month.getYear()).append(" 年 ").append(month.getMonthValue()).append(" 月 · ")
                 .append(months.get(month).size()).append(" 张\n\n").append(nav).append("\n\n");
             grid(page, months.get(month));
@@ -94,27 +90,26 @@ final class Gallery {
     }
 
     private static void grid(StringBuilder out, List<Images> images) {
-        out.append("<table>\n");
-        for (int i = 0; i < images.size(); i += 3) {
-            out.append("<tr>\n");
-            for (int j = i; j < i + 3; j++) {
-                out.append("<td width=\"33%\" align=\"center\" valign=\"top\">");
-                if (j < images.size()) {
-                    Images image = images.get(j);
-                    out.append(photo(image, false)).append("<br><strong>").append(caption(image))
-                       .append("</strong><br>").append(image.getDate()).append(" · ").append(download(image));
-                }
-                out.append("</td>\n");
+        // Lead with one wide image for odd counts, then pair the remaining photos.
+        for (int i = 0; i < images.size();) {
+            boolean wide = (images.size() - i) % 2 != 0;
+            int end = i + (wide ? 1 : 2);
+            out.append("<p>").append(photo(images.get(i), wide));
+            if (!wide) out.append(" ").append(photo(images.get(i + 1), false));
+            for (int j = i; j < end; j++) {
+                Images image = images.get(j);
+                out.append("<br><sub>").append(wide ? "" : (j == i ? "左　" : "右　")).append(image.getDate()).append("　")
+                   .append(download(image)).append("</sub>　").append(caption(image));
             }
-            out.append("</tr>\n");
+            out.append("</p>\n\n");
+            i = end;
         }
-        out.append("</table>\n\n");
     }
 
     private static String photo(Images image, boolean large) {
         String url = escape(image.getUrl());
-        String size = large ? "&amp;w=1200" : "&amp;w=384&amp;h=216&amp;rs=1&amp;c=4";
-        return "<a href=\"" + url + "\"><img width=\"100%\" src=\"" + url + size
+        String size = large ? "&amp;w=1200" : "&amp;w=720&amp;h=405&amp;rs=1&amp;c=4";
+        return "<a href=\"" + url + "\"><img width=\"" + (large ? "100%" : "49%") + "\" src=\"" + url + size
                 + "\" alt=\"" + caption(image) + "\"></a>";
     }
 
