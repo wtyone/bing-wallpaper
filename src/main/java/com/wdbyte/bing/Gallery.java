@@ -28,7 +28,7 @@ final class Gallery {
                 image -> YearMonth.parse(image.getDate().substring(0, 7)), TreeMap::new, Collectors.toList()));
         List<YearMonth> keys = new ArrayList<>(months.keySet());
         StringBuilder home = new StringBuilder();
-        home.append(photo(latest, true)).append("\n\n<p align=\"center\"><strong>")
+        home.append(photo(latest, "100%", true)).append("\n\n<p align=\"center\"><strong>")
             .append(caption(latest)).append("</strong><br><sub>").append(latest.getDate());
         int credit = latest.getDesc().indexOf('©');
         if (credit >= 0) {
@@ -85,26 +85,36 @@ final class Gallery {
     }
 
     private static void gallery(StringBuilder out, List<Images> images) {
-        for (int start = 0; start < images.size(); start += 5) {
-            int end = Math.min(start + 5, images.size());
+        for (int start = 0; start < images.size(); start += 6) {
+            int end = Math.min(start + 6, images.size());
             if (start > 0) {
                 out.append("<details><summary>").append(images.get(start).getDate());
                 if (end > start + 1) out.append(" 至 ").append(images.get(end - 1).getDate());
                 out.append(" · ").append(end - start).append(" 张</summary>\n\n");
             }
-            for (Images image : images.subList(start, end)) {
-                out.append("<p align=\"center\">").append(photo(image, false))
-                   .append("<br>").append(caption(image)).append("<br><sub>")
-                   .append(image.getDate()).append(" · ").append(download(image)).append("</sub></p>\n\n");
+            out.append("<table>\n");
+            for (int i = start; i < end; i += 2) {
+                out.append("<tr>\n");
+                for (int j = i; j < Math.min(i + 2, end); j++) {
+                    Images image = images.get(j);
+                    boolean single = i + 1 == end;
+                    out.append(single ? "<td colspan=\"2\"" : "<td width=\"50%\"")
+                       .append(" align=\"center\" valign=\"top\">")
+                       .append(photo(image, single ? "50%" : "100%", false))
+                       .append("<br>").append(caption(image)).append("<br><sub>")
+                       .append(image.getDate()).append(" · ").append(download(image)).append("</sub></td>\n");
+                }
+                out.append("</tr>\n");
             }
+            out.append("</table>\n\n");
             if (start > 0) out.append("</details>\n\n");
         }
     }
 
-    private static String photo(Images image, boolean large) {
+    private static String photo(Images image, String width, boolean large) {
         String url = escape(image.getUrl());
-        return "<a href=\"" + url + "\"><img width=\"" + (large ? "100%" : "680")
-                + "\" src=\"" + url + (large ? "&amp;w=1600" : "&amp;w=1200")
+        return "<a href=\"" + url + "\"><img width=\"" + width
+                + "\" src=\"" + url + (large ? "&amp;w=1600" : "&amp;w=960&amp;h=540&amp;rs=1&amp;c=4")
                 + "\" alt=\"" + caption(image) + "\"></a>";
     }
 
